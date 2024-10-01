@@ -1,0 +1,306 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease-in-out;
+    overflow: scroll;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Close button inside the sidebar */
+.sidebar .close-btn {
+    font-size: 30px;
+    color: white;
+    background: none;
+    border: none;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    display: none; /* Hide by default */
+}
+
+/* Header for mobile view */
+.mobile-header {
+    display: none; /* Initially hidden */
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobile-header h1 {
+    font-size: 24px;
+}
+
+.menu-btn {
+    font-size: 30px;
+    background: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.sidebar h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.sidebar-menu {
+    list-style: none;
+    height: 100%;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 10px;
+    width: auto;
+}
+
+.sidebar-menu li a, .sidebar-menu li span {
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+    padding-left: 0;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.sidebar-menu li a:hover {
+    color: #ed5c2f; /* Highlight color */
+}
+
+.nested-menu {
+    list-style: none;
+    padding-left: 20px; /* Indentation for nested items */
+}
+
+.nested-menu li {
+    margin-bottom: 8px;
+}
+
+.nested-menu li a {
+    font-size: 16px;
+}
+
+.sidebar nav {
+    flex-grow: 10;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    width: auto;
+    padding: 0;
+}
+
+.sidebar nav ul li {
+    margin-bottom: 15px;
+}
+
+.sidebar nav ul li a {
+    color: rgb(188, 188, 188);
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s ease;
+    margin-left: 15px;
+    width: auto;
+}
+
+.sidebar nav ul li a:hover {
+    color: #ffffff; /* Highlight color */
+}
+
+.dropdown a:hover {
+    text-decoration: none;
+}
+
+/* About Section Styling */
+.cut-in-bg {
+    background-color: #fff;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    padding: 5rem 1rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.cut-in-content {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.cut-in-bg p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Projects Section Styling */
+
+.project-list {
+    display: block;
+    margin-top: 3rem;
+}
+
+.project-item {
+    background-color: rgba(255, 255, 255, 0.8); /* Slight transparency */
+    border-radius: 15px;
+    overflow: hidden;
+    width: 90%;
+    margin: 2rem auto;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(0);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.thumbnail {
+    width: 50%;
+    object-fit: cover;
+}
+
+.project-content {
+    padding: 2rem;
+    flex: 1;
+}
+
+.project-content h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.project-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.tags {
+    margin: 1rem 0;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #b1b5c7;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin: 0.2rem;
+}
+
+.btn {
+    text-decoration: none;
+    color: white;
+    background-color: #b1b5c7;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #868996;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #222;
+    color: white;
+    margin-top: 2rem;
+}
+
+#animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+}
+
+/* Content section styles */
+.content {
+    margin-left: 250px; /* Leave space for the sidebar */
+}
+
+/* Sidebar for larger screens */
+@media (min-width: 769px) {
+    .sidebar .close-btn {
+        display: none; /* Ensure close button is hidden on large screens */
+    }
+}
+
+/* Responsive Design for Full-Width Items */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%); /* Hidden off-screen by default */
+        width: 100%; /* Full width when shown */
+        box-shadow: none;
+    }
+
+    .mobile-header {
+        display: flex; /* Show the header with name and menu button */
+    }
+
+    .content {
+        margin-left: 0; /* Reset margin */
+    }
+
+    .sidebar.open {
+        transform: translateX(0); /* Slide in the sidebar */
+    }
+
+    .sidebar .close-btn {
+        display: block; /* Ensure close button is hidden on large screens */
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .mobile-header h1 {
+        font-size: 18px;
+    }
+
+    .menu-btn {
+        font-size: 24px;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}

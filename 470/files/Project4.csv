@@ -1,7 +1,0 @@
-﻿Name,Quantity,Component
-"U1",1," Arduino Uno R3"
-"R1, R2, R3",3,"1 MΩ Resistor"
-"D1",1,"Red LED"
-"D2",1,"Yellow LED"
-"D3",1,"Blue LED"
-"R4, R5, R6",3,"220 Ω Resistor"

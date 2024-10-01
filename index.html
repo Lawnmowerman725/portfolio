@@ -3,395 +3,67 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Colby Heaton</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
-    <style>
-        .rounded {
-            border-radius: 25px;
-        }
-
-        footer {
-            color: #999 !important;
-        }
-
-        .white-tag {
-            border-radius: 12px;
-            background-color: white;
-            font-size: 1.0rem;
-            padding: 6px;
-            margin-left: 0rem;
-        }
-
-        .gray-tag {
-            border-radius: 12px;
-            background-color: #dddddd;
-            font-size: 1.0rem;
-            padding: 6px;
-            margin-left: 0rem;
-        }
-
-        * {
-            font-family: 'Open Sans', sans-serif;
-            font-weight: 300;
-        }
-
-        h1 {
-            font-weight: 600;
-            font-size: 2rem;
-        }
-
-        u {
-            font-weight: 600;
-        }
-
-        h2 {
-            font-weight: 600;
-            font-size: 1.6rem;
-        }
-
-        p,
-        a,
-        li {
-            font-size: 1.4rem;
-            line-height: 2.0em;
-        }
-
-        div>.width-image {
-            height: auto;
-            width: 100%;
-            margin-left: 0;
-            margin-right: auto;
-            display: block;
-        }
-
-        .center-text {
-            text-align: center;
-        }
-
-        .left-text {
-            text-align: left;
-        }
-
-        h1.center-text,
-        h1.left-text {
-            font-size: 1.6rem;
-        }
-
-        p.center-text,
-        li.center-text,
-        p.left-text,
-        li.left-text,
-        ul.left-text {
-            font-size: 1.2rem;
-        }
-
-        .center-button {
-            width: 100%;
-            margin-left: auto;
-            margin-right: auto;
-            display: block;
-            font-size: 1.8rem;
-            font-weight: 600;
-            position: relative;
-            bottom: 0;
-            border: none;
-            border-radius: 12px;
-        }
-
-        .light-button {
-            background-color: #ffffff;
-            transition: 0.3s;
-        }
-
-        .gray-button {
-            background-color: #dddddd;
-            transition: 0.3s;
-        }
-
-        .bottom-align :hover {
-            background-color: #b1b1b1;
-        }
-
-        .flex-container {
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .main-image {
-            width: 480px;
-            height: auto;
-            margin-left: auto;
-            margin-right: auto;
-            padding-top: 10rem;
-            display: block;
-        }
-
-        @media screen and (max-width: 700px) {
-            .main-image {
-                width: 60vw;
-                padding-top: 6rem;
-            }
-        }
-
-        .project-section {
-            background-color: #dddddd;
-        }
-
-        .signature {
-            font-family: 'Caveat', cursive;
-            font-size: 3.0em;
-            text-align: right;
-        }
-
-        .detail-column {
-            margin-right: 3em;
-        }
-
-        @media screen and (max-width: 770px) {
-            .detail-column {
-                margin-right: 0;
-                margin-bottom: 3rem;
-            }
-        }
-
-        .large-margin {
-            width: 1280px;
-            margin-left: auto;
-            margin-right: auto;
-            display: block;
-        }
-
-        @media screen and (max-width: 1280px) {
-            .large-margin {
-                width: 90vw;
-            }
-        }
-
-        a.navbar-text {
-            color: white;
-            background-color: hsl(0, 0%, 4%);
-            transition: 0.4s;
-        }
-
-        a.navbar-text:hover {
-            color: black;
-            background-color: white;
-        }
-
-        a>img {
-            transition: 0.4s;
-            width: 230px;
-            margin-left: 3vw;
-        }
-
-        a>img:hover {
-            width: 240px;
-        }
-
-        #project-header {
-            font-size: 2.5rem;
-        }
-
-    </style>
-
-    <link rel="icon" type="image/png" href="images/favicon-32x32.png" sizes="32x32" />
-    <link rel="icon" type="image/png" href="images/favicon-16x16.png" sizes="16x16" />
-    <title>Colby Heaton - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation"
-        aria-label="main navigation">
-        <div class="navbar-brand">
-            <a class="navbar-item" href="index.html">
-                <img src="images/name.png">
-            </a>
+    <canvas id="animated-bg"></canvas>
 
-            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
-                data-target="hamburger-target">
-                <span aria-hidden="true"></span>
-                <span aria-hidden="true"></span>
-                <span aria-hidden="true"></span>
-            </a>
-        </div>
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
 
-        <div id="hamburger-target" class="navbar-menu">
-            <div class="navbar-end">
-                <div class="navbar-item has-dropdown is-hoverable">
-                    <a class="navbar-link navbar-text is-arrowless py-5">
-                        Projects
-                    </a>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><span>Game Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="#plague">Plague</a></li>
+                    <li><a href="#prism-planet">Prism Planet</a></li>
+                    <li><a href="#arcade-arena">Arcade Arena</a></li>
+                    <li><a href="#repentance">Repentance</a></li>
+                    <li><a href="#game-modding">Game Modding</a></li>
+                </ul>
+                <li><span>Web Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="#word-wheel">Word Wheel Online</a></li>
+                    <li><a href="#jabber">jabber</a></li>
+                </ul>
+                <li><span>Software Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="#badreads">Badreads</a></li>
+                    <li><a href="#truck-schedule">Truck Schedule Display</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
 
-                    <div class="navbar-dropdown is-right">
-                        <a class="navbar-item" href="plague/index.html">
-                            Plague
-                        </a>
-                        <a class="navbar-item" href="prism-planet/index.html">
-                            Prism Planet
-                        </a>
-                    </div>
-
-
-                </div>
-                <a href="470/index.html" class="navbar-item navbar-text">
-                    IGME-470 Blog
-                </a>
-                 <a href="//github.com/clh5602/" class="navbar-item navbar-text">
-                    Github
-                </a>
-                <a href="resume.html" class="navbar-item navbar-text">
-                    Resume
-                </a>
-            </div>
-        </div>
-    </nav>
-
-    <figure class="image main-image mb-0"><img src="images/colbyASCII.png">
-    </figure>
-
-    <hr class="mt-0">
-
-    <h1 class="has-text-black has-text-centered pt-3 mx-4"><strong>Software Developer <span
-                class="has-text-grey-light">&#x2022</span> Web Developer <span
-                class="has-text-grey-light">&#x2022</span> Game Developer</strong></h1>
-
-    <div class="section large-margin">
-        <p>Hey there! My name's <strong>Colby Heaton</strong>, and I'd like to welcome you to my portfolio! I'm
-            currently a third-year student
-            at the <strong>Rochester Institute of Technology</strong>, studying for a Bachelor of Science degree in
-            <strong>New Media Interactive
-                Development</strong>, while simultaneously pursuing a minor in <strong>Computer Science</strong>. The
-            world of "New Media Interactive
-            Development" is one of innovation, creativity, and exploration; by engaging with the digital landscape in
-            new and exciting ways, I believe
-            we can create a future to be proud of. With supplemental experience from my time in the Computer Science
-            minor, I strive to play a well-rounded
-            role in any software development team I'm a part of!
-        </p>
-        <h2 class="signature mt-5 mr-5">- Colby Heaton</h2>
-    </div>
-
-
-    <h1 class="has-text-black py-0 has-text-centered" id="project-header"><u>Projects</u></h1>
-
-    <div class="project-section">
-        <div class="section columns large-margin mt-6">
-            <div class="column p-0 detail-column">
-                <h1 class="has-text-black">Plague</h1>
-                <hr class="my-0 has-background-black">
-
-                <p class="has-text-black left-text py-3">April 2023
-                    <br><br>
-                    Over the course of six months, I've worked with a composer
-                    and artist to create a complex dungeon-crawling RPG. After the initial prototype won "Best Design" at the
-                    RIT Game Dev Club's 2022 Halloween Jam, we've pushed this project to its limits. Each dungeon in the game is represented
-                    by a 2D array - I created a system that takes the dungeon data, as well as the player's location, and draws numerous
-                    sprites on screen to represent the player's view. Additionally, every enemy, spell, and item are dynamically created at the
-                    start of each session by reading external .csv files. The entire system has been automated by me - if we wanted to add a new enemy,
-                    we'd just need to add a new row onto the enemy .csv, fill in the required data, and the game handles the rest.
+    <div class="content">
+        <section class="cut-in-bg">
+            <div class="cut-in-content">
+                <h2>About Me</h2>
+                <p>Hi, I'm [Your Name], a passionate game developer with a focus on creating unique and engaging game
+                    experiences. I specialize in game design, development, and project management. Explore my work
+                    below!
                 </p>
-                <h2 class="has-text-black pt-4 left-text">Tags: <span class="white-tag">JavaScript</span>
-                    <span class="white-tag">GML</span> <span class="white-tag">Leadership</span>
-                    <span class="white-tag">GameMaker Studio 2</span> <span class="white-tag">Github</span>
-                    <span class="white-tag">JSON</span> <span class="white-tag">.csv</span>
-                </h2>
             </div>
-
-            <div class="column p-0 is-one-third">
-                <img class="width-image is-square rounded" src="images/plague-thumb.png">
-                <div class="bottom-align">
-                    <a href="plague/index.html" class="button light-button center-button mt-4">
-                        See More
-                    </a>
-                </div>
-            </div>
-        </div>
+        </section>
     </div>
 
-    <div>
-        <div class="section columns large-margin mt-6">
-            <div class="column p-0 detail-column">
-                <h1 class="has-text-black">Prism Planet</h1>
-                <hr class="my-0 has-background-black">
-
-                <p class="has-text-black left-text py-3">March 2023
-                    <br><br>
-                    Defend the titular "Prism Planet" from an endless onslaught of mysterious invaders in this short,
-                    arcade-like browser experience. This project was my first major exposure to the Unity engine, and
-                    it served a fantastic opportunity to delve deeper into the world of C# and Unity as a whole.
-                    In addition to creating every art asset for the game, I also implemented a rudimentary procedural
-                    generation
-                    system so that no two waves are the exact same. With multiple enemy types and a combo system that
-                    encourages skilled
-                    play, I'm very proud of the result.
-                </p>
-                <h2 class="has-text-black pt-4 left-text">Tags: <span class="gray-tag">C#</span>
-                    <span class="gray-tag">Unity</span> <span class="gray-tag">Visual Studio</span>
-                    <span class="gray-tag">Blender</span> <span class="gray-tag">Art</span>
-                    <span class="gray-tag">Web</span> <span class="gray-tag">Github</span>
-
-                </h2>
-            </div>
-
-            <div class="column p-0 is-one-third">
-                <img class="width-image is-square rounded" src="images/prism-thumb.png">
-                <div class="bottom-align">
-                    <a href="prism-planet/index.html" class="button gray-button center-button mt-4">
-                        See More
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <hr>
-
-    <div class="large-margin section my-0">
-        <h1 class="has-text-black pb-5"><u>Contact Me</u></h1>
-        <ul class="has-text-black">
-            <li>Email (Preferred) - clh5602@rit.edu</li>
-            <li>Phone - (570) 337-8385</li>
-            <li>Address - Forksville, PA
-            </li>
-        </ul>
-    </div>
-
-    <footer class="footer has-background-black">
-        <hr class="has-background-dark">
-        &copy 2024 Colby Heaton All Rights Reserved.
-    </footer>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-
-            // Get all "navbar-burger" elements
-            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
-
-            // Add a click event on each of them
-            $navbarBurgers.forEach(el => {
-                el.addEventListener('click', () => {
-
-                    // Get the target from the "data-target" attribute
-                    const target = el.dataset.target;
-                    const $target = document.getElementById(target);
-
-                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
-                    el.classList.toggle('is-active');
-                    $target.classList.toggle('is-active');
-
-                });
-            });
-
-        });
-    </script>
+    <script src="script.js"></script>
+    <script src="animation.js"></script>
 </body>
 
 </html>
