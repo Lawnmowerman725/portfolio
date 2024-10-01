@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        .nav-button:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        .nav-button {
+            background-color: #f0f0f0;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 20px;
+            color: #222;
+            font-weight: 600;
+        }
+        
+        .controls {
+            text-align: center;
+        }
+
+        .rounded {
+            border-radius: 25px;
+        }
+
+        * {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 300;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 2.3rem;
+        }
+
+        p,
+        a,
+        li {
+            font-size: 1.4rem;
+        }
+
+        div>.width-image {
+            height: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10%;
+            display: block;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .left-text {
+            text-align: left;
+        }
+
+        h1.center-text,
+        h1.left-text {
+            font-size: 1.6rem;
+        }
+
+        p.center-text,
+        li.center-text,
+        p.left-text,
+        li.left-text,
+        ul.left-text {
+            font-size: 1.2rem;
+        }
+
+        .center-button {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            position: relative;
+            bottom: 0;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .center-game {
+            width: 1080px;
+            height: 630px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .center-game {
+                width: 90vw;
+                height: 52.5vw;
+            }
+        }
+
+        div.post-header:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        div.post-header {
+            background-color: #f0f0f0;
+        }
+
+        .is-3by4-width {
+            width: 360px;
+            height: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-4by3-width {
+            width: 480px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-9by16-width {
+            width: 360px;
+            height: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-16by9-width {
+            width: 640px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+
+        .top-element {
+            padding-top: 7rem;
+        }
+    </style>
+
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation"
+        aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                 <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mx-6 top-element mb-0">
+        <a href="./index.html">
+            <ul class="ml-5">Back to Blog Posts</ul>
+        </a>
+        <h1 class="has-text-black px-6 pt-4 is-size-1 has-text-centered"><u>Homework 12: Knock Lock</u></h1>
+        <h3 class="has-text-black pb-6 is-size-4 has-text-centered">October 14, 2023</h3>
+        <p class="has-text-black px-5">
+            The "Knock Lock" - nice rhyme. This was a pretty creative project - the idea was that we were supposed to create a lock
+            box, with the Arduino acting as the lock and key. A servo motor would rotate into position to keep the lid shut.
+            Someone would then need to knock on a specific part of the box twice at the correct intensity, making the Arduino happy,
+            and disarming the lock.
+        </p>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0 columns">
+
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>The Circuit</strong></h2>
+            <p class="mx-5">
+                This circuit has four actuators: three LEDs, and the servo motor. Each LED is a different color,
+                and they are connected to the Arduino's digital pins. The program will light up specific LEDs to
+                convey the current state of the lock to the user. When the red LED is on, the lock is enabled, and
+                when the green LED is on, the lock is disabled. Lastly, the yellow LED will light up for a brief moment
+                every time the piezo senses a proper knock.<br><br>
+                The circuit will only check for knocks when the lock is ... locked. Once the requisite amount of knocks
+                has been met, the servo motor will be instructed to rotate to the "off" position. When in this state,
+                the user simply needs to press the button below the piezo to re-arm it.<br><br>
+                What makes this circuit special is its main form of input - the piezo. Using "knocks" to
+                interact with a circuit is something you don't see everyday, and it's fascinating to me that
+                a piezo can accomplish this. In the past, we've used the piezo to output different tones by
+                vibrating the membrane inside it with differing levels of voltage. If the user were to cause this membrane to vibrate, such as 
+                by knocking on it, we can use the piezo to sense "vibrations" and their intensity.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width">
+                <img src="img/knockCircuit.png">
+            </figure>
+
+            <figure class="image is-16by9-width my-6">
+                <img src="img/knockSchematic.png">
+            </figure>
+
+            <figure class="image is-3by4-width my-6">
+                <img src="img/knockParts.png">
+            </figure>
+
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5"><strong>Code Explanation</strong></h2>
+            <p>
+                The program has two overall states - "locked" or "unlocked". When it's supposed to be "unlocked", the
+                program is just waiting for the user to press the button. Once it senses this, it will tell the servo
+                motor to rotate into position, light up the correct LED, and switch into the "locked" state. When "locked",
+                it's constantly reading input from the piezo, listening for a knock. There's a custom function, "checkForKnock",
+                which is responsible for verifying that knocks are of the correct intensity. If a proper knock has occurred, it will
+                increment the amount of knocks, and light up the yellow LED. After the required amount of knocks have been sensed, the program
+                will switch back to the "unlocked" state, rotating the servo motor back into the "off" position, and resetting the knock counter.
+            </p> 
+
+
+        </div>
+        <div class="column">
+            <figure class="image is-9by16-width mb-5">
+                <img src="img/knockCode.png">
+            </figure>
+        </div>
+    </div>
+
+    <hr>
+
+    <figure class="image is-9by16-width mt-6 mb-2">
+        <img src="img/knockAction.gif">
+    </figure>
+
+    <h4 class="has-text-black pb-6 is-size-5 has-text-centered">Knocking on the piezo causes the motor to "unlock".</h4>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5"><strong>In Conclusion...</strong></h2>
+        <p> I've read ahead in the book a little, since I want to get homework out of the way for the upcoming weekend. It seems that the
+            circuits in the final chapters will not reach the complexity of this circuit. They will still cover interesting topics, just in a unique format
+            that doesn't require as much circuitry. Aside from the blog posts, building the circuits from the book takes up the most amount
+            of time in these assignments. It's pretty relaxing if you like that sort of thing, searching through parts and following directions.
+            Tearing down the circuit and putting everything back where they belong also takes some time, so I'm looking forward to these upcoming
+            assignments. When these circuits get as busy as they have been, I've found myself using tweezers to place jumper wires in hard-to-reach spots.
+        </p>
+
+        <div class="columns mt-5">
+            <div class="column">
+                <a href="./post13.html"><div class="nav-button">&lt Previous</div></a>
+            </div>
+            <div class="column">
+                <a href="./post14.html"><div class="nav-button">Next &gt</div></a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer has-background-black">
+        <hr class="has-background-dark">
+        &copy 2023 Colby Heaton All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>

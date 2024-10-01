@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Colby Heaton - Scribble Sprint</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+	<style>
+		body {
+			cursor: url(images/move.png) 0 16, crosshair;
+		}
+
+		.top-element {
+			padding-top: 7rem;
+		}
+
+		canvas {
+			padding-left: 0;
+			padding-right: 0;
+			margin-left: auto;
+			margin-right: auto;
+			margin-top: 2rem;
+			display: block;
+			padding: 10px;
+		}
+
+		.controls {
+			text-align: center;
+		}
+
+		.rounded {
+			border-radius: 25px;
+		}
+
+		* {
+			font-family: 'Open Sans', sans-serif;
+			font-weight: 300;
+		}
+
+		h1 {
+			font-weight: 600;
+			font-size: 2.3rem;
+		}
+
+		p,
+		a,
+		li {
+			font-size: 1.4rem;
+		}
+
+		div>.width-image {
+			height: auto;
+			width: 80%;
+			margin-left: auto;
+			margin-right: auto;
+			margin-top: 10%;
+			display: block;
+		}
+
+		.center-text {
+			text-align: center;
+		}
+
+		.left-text {
+			text-align: left;
+		}
+
+		h1.center-text,
+		h1.left-text {
+			font-size: 1.6rem;
+		}
+
+		p.center-text,
+		li.center-text,
+		p.left-text,
+		li.left-text,
+		ul.left-text {
+			font-size: 1.2rem;
+		}
+
+		.center-button {
+			width: 80%;
+			margin-left: auto;
+			margin-right: auto;
+			display: block;
+			font-size: 1.2rem;
+			font-weight: 600;
+			position: relative;
+			bottom: 0;
+		}
+
+		.flex-container {
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+		}
+
+		.large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+	</style>
+
+	<link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+	<link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+	<nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation"
+        aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                 <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+	<div class="top-element"></div>
+
+	<!-- External libraries -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/6.5.8/browser/pixi.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.3/howler.min.js"></script>
+
+	<!-- My JS files -->
+	<script src="js/utilities.js"></script>
+	<script src="js/classes.js"></script>
+	<script src="js/main.js"></script>
+
+	<div class="controls m-4 py-4 has-background-black rounded">
+		<h1 class="mb-2 has-text-light">Scribble Sprint!</h1>
+		<p class="has-text-light pb-2">Touch the flag in each level to progress to the next stage. There are four levels
+			in total!<br>
+			Click on the canvas to create a platform, but watch out! You have a limited supply of ink to create these
+			platforms!<br>
+			Click the reset button to remove your platforms and return to the start of the current stage. It refills
+			your
+			ink!<br>
+			W Key to Jump!<br>
+			A and D keys to move Left and Right!<br>
+			Once you complete a level, click the screen to move on.
+		</p>
+	</div>
+
+	<hr>
+
+	<div class="mx-6 mt-0 mb-0">
+		<h1 class="has-text-black p-5"><u>Description</u></h1>
+		<p class="has-text-black px-5">
+			<em>Scribble Sprint!</em> is a browser game that I developed for my final project of IGME 235. The game
+			contains four levels in which players must guide a doodle character to the goal flag. The main gimmick is
+			that
+			players can place platforms anywhere inside a level with a click of the mouse.<br><br>
+			Written entirely in JavaScript, <em>Scribble Sprint!</em> makes liberal use of custom JavaScript classes,
+			arrays, and object literals. Additionally, the game employs the use of PixiJS to display the graphics on a
+			canvas.
+			The sprites and sound effects were created by me.<br><br>
+			Over the course of development, there were several checkpoints where our class shared critiques on each
+			other's projects.
+			These moments served as great experience on how to give and receive feedback - <em>Scribble Sprint!</em>
+			would not have been
+			the same without them.<br><br>
+			Lastly, this project had a unique issue - since users would be playing the game on a variety of machines
+			with different
+			levels of computational power and network access, each user would be running the game at a different
+			framerate. For example,
+			a user with an older machine would be playing the game in a sort of "slow motion," since their device was
+			incapable of performing
+			the necessary calculations in time. Additionally, users with more powerful devices would experience the game
+			at lightning speeds,
+			rendering it nearly unplayable. To address this problem, I utilized a "delta time" value - essentially, if
+			the game was running at a slower
+			rate, the characters would move faster, and vice versa.
+		</p>
+	</div>
+
+	<hr>
+
+	<div class="section columns mx-5">
+		<div class="column has-background-light rounded">
+			<h1 class="has-text-black p-5">Roles</h1>
+			<ul class="has-text-black px-6">
+				<li>Solo Developer</li>
+				<li>Programmer</li>
+				<li>Designer</li>
+				<li class="pb-4">Artist</li>
+			</ul>
+		</div>
+		<div class="column is-offset-1 has-background-light rounded">
+			<h1 class="has-text-black p-5">Software</h1>
+			<ul class="has-text-black px-6">
+				<li>Visual Studio Code</li>
+				<li class="pb-4">FileZilla</li>
+			</ul>
+		</div>
+	</div>
+
+	<footer class="footer has-background-black">
+		<hr class="has-background-dark">
+		&copy 2023 Colby Heaton All Rights Reserved.
+	</footer>
+
+	<script>
+		document.addEventListener('DOMContentLoaded', () => {
+
+			// Get all "navbar-burger" elements
+			const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+			// Add a click event on each of them
+			$navbarBurgers.forEach(el => {
+				el.addEventListener('click', () => {
+
+					// Get the target from the "data-target" attribute
+					const target = el.dataset.target;
+					const $target = document.getElementById(target);
+
+					// Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+					el.classList.toggle('is-active');
+					$target.classList.toggle('is-active');
+
+				});
+			});
+
+		});
+	</script>
+</body>
+
+</html>

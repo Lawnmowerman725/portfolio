@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        .controls {
+            text-align: center;
+        }
+
+        .nav-button:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        .nav-button {
+            background-color: #f0f0f0;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 20px;
+            color: #222;
+            font-weight: 600;
+        }
+
+        .rounded {
+            border-radius: 25px;
+        }
+
+        * {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 300;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 2.3rem;
+        }
+
+        p,
+        a,
+        li {
+            font-size: 1.4rem;
+        }
+
+        div>.width-image {
+            height: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10%;
+            display: block;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .left-text {
+            text-align: left;
+        }
+
+        h1.center-text,
+        h1.left-text {
+            font-size: 1.6rem;
+        }
+
+        p.center-text,
+        li.center-text,
+        p.left-text,
+        li.left-text,
+        ul.left-text {
+            font-size: 1.2rem;
+        }
+
+        .center-button {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            position: relative;
+            bottom: 0;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .center-game {
+            width: 1080px;
+            height: 630px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .center-game {
+                width: 90vw;
+                height: 52.5vw;
+            }
+        }
+
+        div.post-header:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        div.post-header {
+            background-color: #f0f0f0;
+        }
+
+        .is-3by4-width {
+            width: 360px;
+            height: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-4by3-width {
+            width: 480px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-9by16-width {
+            width: 360px;
+            height: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-16by9-width {
+            width: 640px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+
+        .top-element {
+            padding-top: 7rem;
+        }
+    </style>
+
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mx-6 top-element mb-0">
+        <a href="./index.html">
+            <ul class="ml-5">Back to Blog Posts</ul>
+        </a>
+        <h1 class="has-text-black px-6 pt-4 is-size-1 has-text-centered"><u>Homework 10: Zoetrope</u></h1>
+        <h3 class="has-text-black pb-6 is-size-4 has-text-centered">October 5, 2023</h3>
+        <p class="has-text-black px-5">
+            A zoetrope is a device that attempts to convey motion by spinning a series of drawings in rapid
+            succession. This assignment was supposed to replicate this device with a DC motor and a few of the crafting
+            supplies from the starter kit, but I was unable to get the crafting part to work, it always ended up
+            a bit lopsided. So, I just attached a paper clip to the end of the motor, and I ended up with a double
+            spinning
+            clip of death instead.
+        </p>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0 columns">
+
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>The Circuit</strong></h2>
+            <p class="mx-5">
+                This circuitry looks intimidating, with the amount of jumper wires and components, but
+                it's a little more manageable once you break it down. The two buttons at the top of the
+                breadboard are wired in a similar way, with green jumper cables attaching them to the Arduino - this
+                is just so we can see their values. One of these buttons will determine if the motor is powered,
+                and the other button will determine the direction that the motor spins. Next, the potentiometer is
+                wired so that we can read its value via the Arduino's analog A0 pin.
+                <br><br>
+                Newly introduced in this assignment is the integrated circuit called an H-Bridge. An integrated circuit
+                is a component that has its own function, as well as its own implementation inside the component. The
+                job
+                of an IC could be accomplished by replicating its interior on the breadboard, but ICs are nifty
+                all-in-one packages
+                that handle that work for us. This H-Bridge has 16 pins that connect to the Arduino. For our purposes,
+                this component
+                will act like an XOR gate. In this circuit, there are two main input pins; if these pins are both HIGH
+                or both LOW, then
+                the motor will not spin. If one of them is HIGH while the other one is low, the motor will be allowed to
+                spin, with the
+                direction being determined by the HIGH pin. Changing which pin is high will alter the polarity of the
+                H-Bridge's output,
+                which effects the direction that the motor spins.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width">
+                <img src="img/zoetropeCircuit.png">
+            </figure>
+
+            <figure class="image is-16by9-width my-6">
+                <img src="img/zoetropeSchematic.png">
+            </figure>
+
+            <figure class="image is-4by3-width my-6">
+                <img src="img/zoetropeParts.png">
+            </figure>
+
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5"><strong>Code Explanation</strong></h2>
+            <p>
+                This was the first assignment that I was unable to fit the entire code inside a single screenshot, so
+                that's cool.
+                The stuff that was cut off at the top of the screenshot was nothing special, it was just the standard
+                declaration of
+                variables and setting up specific pins as inputs and outputs. Inside the loop, the code reads the values
+                from our three forms
+                of input, being the on/off button, the direction button, and the speed dial. If it sensed a change, the
+                code will then
+                handle turning the motor on and off, and changing the direction of the motor. As stated above, changing
+                the direction of the
+                motor means changing which pins are HIGH and LOW.
+            </p>
+
+
+        </div>
+        <div class="column">
+            <figure class="image is-9by16-width mb-5">
+                <img src="img/zoetropeCode.png">
+            </figure>
+        </div>
+    </div>
+
+    <hr>
+
+    <figure class="image is-4by3-width mt-6 mb-2">
+        <img src="img/zoetropeAction.gif">
+    </figure>
+
+    <h4 class="has-text-black pb-6 is-size-5 has-text-centered">Speed is controlled by the dial, and one of the buttons
+        changes the direction.</h4>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5"><strong>In Conclusion...</strong></h2>
+        <p>The circuits are starting to get really complicated, and not in a good way. With this project and the next
+            one, they're taking up the majority of space on the breadboard,
+            and placing wires on top of other wires is tricky. I imagine that this assignment, that being a controllable
+            multi-directional motor,
+            could be a common component in many larger projects. Since just this part took up that much space, you'd
+            probably need multiple breadboards
+            and Arduinos to create something of higher complexities.
+        </p>
+
+        <div class="columns mt-5">
+            <div class="column">
+                <a href="./post10.html">
+                    <div class="nav-button">&lt Previous</div>
+                </a>
+            </div>
+            <div class="column">
+                <a href="./post12.html">
+                    <div class="nav-button">Next &gt</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer has-background-black">
+        <hr class="has-background-dark">
+        &copy 2023 Colby Heaton All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>

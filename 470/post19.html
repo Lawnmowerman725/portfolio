@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        .controls {
+            text-align: center;
+        }
+
+        .rounded {
+            border-radius: 25px;
+        }
+
+        * {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 300;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 2.3rem;
+        }
+
+        p,
+        a,
+        li {
+            font-size: 1.4rem;
+        }
+
+        div>.width-image {
+            height: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10%;
+            display: block;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .left-text {
+            text-align: left;
+        }
+
+        h1.center-text,
+        h1.left-text {
+            font-size: 1.6rem;
+        }
+
+        p.center-text,
+        li.center-text,
+        p.left-text,
+        li.left-text,
+        ul.left-text {
+            font-size: 1.2rem;
+        }
+
+        .center-button {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            position: relative;
+            bottom: 0;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .center-game {
+            width: 1080px;
+            height: 630px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .center-game {
+                width: 90vw;
+                height: 52.5vw;
+            }
+        }
+
+        div.post-header:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        div.post-header {
+            background-color: #f0f0f0;
+        }
+
+        .is-3by4-width {
+            width: 360px;
+            height: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-4by3-width {
+            width: 480px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-9by16-width {
+            width: 360px;
+            height: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-16by9-width {
+            width: 640px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+
+        .top-element {
+            padding-top: 7rem;
+        }
+
+        .nav-button:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        .nav-button {
+            background-color: #f0f0f0;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 20px;
+            color: #222;
+            font-weight: 600;
+        }
+    </style>
+
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mx-6 top-element mb-0">
+        <a href="./index.html">
+            <ul class="ml-5">Back to Blog Posts</ul>
+        </a>
+        <h1 class="has-text-black px-6 pt-4 is-size-1 has-text-centered"><u>Project 3: Art Project</u></h1>
+        <h3 class="has-text-black pb-6 is-size-4 has-text-centered">December 6, 2023</h3>
+        <p class="has-text-black px-5">
+            The third project of IGME-470 had an extremely wide range of possibilities - we were tasked with creating a
+            work
+            of art. There have been numerous occasions during class presentations where we were exposed to art
+            installations made
+            with an Arduino, and I even gave a presentation about a sand-art coffee table I had discovered on the
+            internet. However, now
+            that it was time to come up with an idea of our own, I was drawing a blank. It was difficult for me to think
+            of something
+            I was happy with that also fit within the allotted two-week period. In the end, I considered objects that
+            personally
+            resonated with me. I always thought that snow globes had a way of transporting the viewer to a distant place
+            or time,
+            so I aimed to capture that feeling with the "Four Seasons Snow Globe".
+
+        </p>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0 columns">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>The Idea</strong></h2>
+            <p class="mx-5">
+                The "Four Seasons Snow Globe" is a digital application made with the p5.js library. The app will
+                display one of four different seasons, with the season being determined by the temperature of the
+                Arduino.
+                For instance, if the Arduino is in an area below 32 degrees Fahrenheit, then a winter scene will be
+                displayed on the screen. Additionally, shaking the Arduino will cause something to happen within the
+                scene.
+                During winter, snow will fall from the sky. During a hot summer night, fireworks will fire off in the
+                distance.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width">
+                <img src="img/project3Idea.png">
+            </figure>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0 columns">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>Development</strong></h2>
+            <p class="mx-5">
+                Now that this course is nearing its end, I'm beginning to see the fruits of my labor. The
+                development of this project went smoothly and quickly thanks to the experience I've gained from
+                my prior projects. Similarly to those projects, I began by drafting the circuit in TinkerCad (check out
+                the <a href="./files/Project3.pdf"><strong>schematic</strong></a> and <a
+                    href="./files/Project3.csv"><strong>parts list</strong></a>). It features a temperature sensor and a
+                tilt sensor
+                like Homeworks 3 and 8, respectively. The LED will activate when it senses violent shaking (it's a good
+                thing, don't worry).
+                Due to my experience with serial communication from Project 2, it was very simple to implement this time
+                around. Lastly,
+                the p5.js application was the most time-consuming component of this project. It wasn't very difficult to
+                create, but drawing the
+                assets took up a decent portion of my development time.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width">
+                <img src="img/project3Circuit.png">
+            </figure>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0 columns">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>In Retrospect</strong></h2>
+            <p class="mx-5">
+                I welcome you to view the two showcase videos - I'm very proud of how this project turned out.
+                I think the Snow Globes are pleasant to look at, and the "shake" effects look convincing enough.
+                I'm especially happy with the fireworks, since their implementation features a tiny amount of
+                trigonometry.
+                As you can see in the videos, I had some difficultly with manipulating the temperature to change the
+                season -
+                if this were an actual product, it would probably feature a potentiometer to select the desired season
+                instead of
+                basing it off the sensed temperature. My biggest regret with this project is not using it as an
+                opportunity to
+                experiment with new ideas and sensors - I'm still using the components provided in the starter kit. This
+                project
+                plays it very safe, and as a result, I can't say I learned too much from its completion. Instead, it
+                provided me with a
+                fantastic opportunity to strengthen my familiarity with the fundamentals, and I believe there's some
+                worth in that.
+                Anyways, I think the quality of my writing is beginning to falter, so I'll give my brain a rest and end
+                it here.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="is-16by9-width mt-6">
+                <iframe src="https://drive.google.com/file/d/1hfoOLwRj9TtKqXExEFOYb6fRa-GCtQ3A/preview" width="640"
+                    height="360" allow="autoplay"></iframe>
+            </figure>
+            <figure class="is-16by9-width mt-6">
+                <iframe src="https://drive.google.com/file/d/1KXcqZvZuEXR9BzCTzv-qhMFv7Yiic7kT/preview" width="640"
+                    height="360" allow="autoplay"></iframe>
+            </figure>
+        </div>
+    </div>
+
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5"><strong>References</strong></h2>
+        <p>
+            Fitzgerald, Scott, and Michael Shiloh. Arduino Projects Book: Everything You Need for Your First Arduino®
+            Projects. Arduino, 2015.
+        </p>
+
+        <div class="columns mt-5">
+            <div class="column">
+                <a href="./post18.html">
+                    <div class="nav-button">&lt Previous</div>
+                </a>
+            </div>
+            <div class="column">
+                <a href="./post20.html">
+                    <div class="nav-button">Next &gt</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer class="footer has-background-black">
+        <hr class="has-background-dark">
+        &copy 2023 Colby Heaton All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+﻿Name,Quantity,Component
+"U1",1," Arduino Uno R3"
+"BAT1",1," 9V Battery"
+"M1",1," DC Motor"
+"S1",1," Pushbutton"
+"R1, R2",2,"10 kΩ Resistor"
+"Q1",1," Ambient Light Sensor [Phototransistor]"
+"U2",1," H-bridge Motor Driver"
+"D1",1,"Red LED"
+"R3",1,"220 Ω Resistor"

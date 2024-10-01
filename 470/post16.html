@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        .controls {
+            text-align: center;
+        }
+
+        .rounded {
+            border-radius: 25px;
+        }
+
+        * {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 300;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 2.3rem;
+        }
+
+        p,
+        a,
+        li {
+            font-size: 1.4rem;
+        }
+
+        div>.width-image {
+            height: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10%;
+            display: block;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .left-text {
+            text-align: left;
+        }
+
+        h1.center-text,
+        h1.left-text {
+            font-size: 1.6rem;
+        }
+
+        p.center-text,
+        li.center-text,
+        p.left-text,
+        li.left-text,
+        ul.left-text {
+            font-size: 1.2rem;
+        }
+
+        .center-button {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            position: relative;
+            bottom: 0;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .center-game {
+            width: 1080px;
+            height: 630px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .center-game {
+                width: 90vw;
+                height: 52.5vw;
+            }
+        }
+
+        div.post-header:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        div.post-header {
+            background-color: #f0f0f0;
+        }
+
+        .is-3by4-width {
+            width: 360px;
+            height: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-4by3-width {
+            width: 480px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-9by16-width {
+            width: 360px;
+            height: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-16by9-width {
+            width: 640px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+
+        .top-element {
+            padding-top: 7rem;
+        }
+
+        .nav-button:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        .nav-button {
+            background-color: #f0f0f0;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 20px;
+            color: #222;
+            font-weight: 600;
+        }
+
+    </style>
+
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation"
+        aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                 <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mx-6 top-element mb-0">
+        <a href="./index.html">
+            <ul class="ml-5">Back to Blog Posts</ul>
+        </a>
+        <h1 class="has-text-black px-6 pt-4 is-size-1 has-text-centered"><u>Homework 15: Hacking Buttons</u></h1>
+        <h3 class="has-text-black pb-6 is-size-4 has-text-centered">October 19, 2023</h3>
+        <p class="has-text-black px-5">
+            This assignment was pretty wonky, and rather creative. Using the Arduino and an optocoupler, we were supposed to
+            tear down a remote control to reach its circuit board, and then connect wires from the Arduino onto the board to activate buttons
+            on the controller. I ended up using a Roku TV remote, and I was able to re-build the controller afterward, so no harm done.
+        </p>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0 columns">
+
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>The Circuit</strong></h2>
+            <p class="mx-5">
+                Allow me to introduce the new component that was used in this assignment: the optocoupler.
+                Optocouplers are another example of an integrated circuit. The ones included in the starter kit
+                have six pins, and they act similarly to a transistor, since they allow one circuit to control another,
+                but without any electrical connection between the two circuits. Inside the optocoupler is an LED and a 
+                photostransitor; when one side of the optocoupler receives current, it activates the LED inside, which in turn
+                allows the photostransitor to close the circuit on the other side.<br><br>
+                The purpose of this circuit is to activate a button on a remote control. I tore apart a TV remote to reach its
+                circuit board. Under each button, the circuitry resembles two conductive forks that do not touch each other.
+                When the user presses a button down, a circular piece of metal makes contact with both forks, allowing electricity to
+                flow and the button to activate. With the Arduino, we'll connect one wire to the ground fork on the controller, and one wire
+                to the positive fork. Then, we'll occasionally send a pulse through the optocoupler, which allows the two wires to
+                briefly be connected. In turn, this will activate the button on the remote.<br><br>
+                As a bonus, I've placed an LED on the circuit connected to the optocoupler. This serves to notify us when the Arduino
+                sends a pulse through the optocoupler.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width">
+                <img src="img/hackCircuit.png">
+            </figure>
+
+            <figure class="image is-4by3-width my-6">
+                <img src="img/hackSchematic.png">
+            </figure>
+
+            <figure class="image is-4by3-width my-6">
+                <img src="img/hackParts.png">
+            </figure>
+
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5"><strong>Code Explanation</strong></h2>
+            <p>
+                This is some of the simplest code we've seen so far. Every five seconds, the Arduino will
+                send power to the optocoupler for 15 milliseconds. This will repeat until the heat death of the universe.
+            </p>
+
+
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width mb-5">
+                <img src="img/hackCode.png">
+            </figure>
+        </div>
+    </div>
+
+    <hr>
+
+    <figure class="image is-3by4-width mt-6 mb-2">
+        <img src="img/hackAction.gif">
+    </figure>
+
+    <h4 class="has-text-black pb-6 is-size-5 has-text-centered">The Arduino decides when to complete the circuit between the green and yellow wires.</h4>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5"><strong>In Conclusion...</strong></h2>
+        <p>It's pretty cool that the masterminds over at Arduino decided to put a creative project as the final
+            assignment in the starter kit - it really subverted expectations. I was expecting some crazy complex circuit with
+            two hundred lines of code, but they decided to showcase some out-of-the-box ideas instead. As the final homework, I believe
+            it served its job well, as it showcased a strange way that the Arduino interacts with the world around us, and it allowed us
+            to use the knowledge we've gained in the past to comprehend how a remote control works.
+        </p>
+
+        <div class="columns mt-5">
+            <div class="column">
+                <a href="./post15.html"><div class="nav-button">&lt Previous</div></a>
+            </div>
+            <div class="column">
+                <a href="./post17.html"><div class="nav-button">Next &gt</div></a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer class="footer has-background-black">
+        <hr class="has-background-dark">
+        &copy 2023 Colby Heaton All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>

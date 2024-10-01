@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        .controls {
+            text-align: center;
+        }
+
+        .rounded {
+            border-radius: 25px;
+        }
+
+        * {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 300;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 2.3rem;
+        }
+
+        p,
+        a,
+        li {
+            font-size: 1.4rem;
+        }
+
+        div>.width-image {
+            height: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10%;
+            display: block;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .left-text {
+            text-align: left;
+        }
+
+        h1.center-text,
+        h1.left-text {
+            font-size: 1.6rem;
+        }
+
+        p.center-text,
+        li.center-text,
+        p.left-text,
+        li.left-text,
+        ul.left-text {
+            font-size: 1.2rem;
+        }
+
+        .center-button {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            position: relative;
+            bottom: 0;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .center-game {
+            width: 1080px;
+            height: 630px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .center-game {
+                width: 90vw;
+                height: 52.5vw;
+            }
+        }
+
+        div.post-header:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        div.post-header {
+            background-color: #f0f0f0;
+        }
+
+        .is-3by4-width {
+            width: 360px;
+            height: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-4by3-width {
+            width: 480px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-9by16-width {
+            width: 360px;
+            height: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-16by9-width {
+            width: 640px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+
+        .top-element {
+            padding-top: 7rem;
+        }
+
+        .nav-button:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        .nav-button {
+            background-color: #f0f0f0;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 20px;
+            color: #222;
+            font-weight: 600;
+        }
+    </style>
+
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mx-6 top-element mb-0">
+        <a href="./index.html">
+            <ul class="ml-5">Back to Blog Posts</ul>
+        </a>
+        <h1 class="has-text-black px-6 pt-4 is-size-1 has-text-centered"><u>Homework 1: Get to know your tools</u></h1>
+        <h3 class="has-text-black pb-6 is-size-4 has-text-centered">September 3, 2023</h3>
+        <p class="has-text-black px-5">
+            At the start of this chapter, the book stated that this assignment would take 30 minutes. In the end, it
+            took me about an hour, with
+            a lot of time spent sifting through the deluge of parts included within the starter kit. There's tons of
+            wires, motors, resistors, capacitors,
+            and other actuators littered throughout the kit's boxes. So while the instructions themselves are easy to
+            understand,
+            actually locating the required parts is a much different story. I'll have to find a better way to store
+            these components,
+            but I'll make do for the time being.</p>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>Baby's First Circuit</strong></h2>
+        <p class="mx-5">Now it's time for the moment I've been waiting for - making my first circuit. This circuit
+            employs the use of three main
+            components: a resistor, a button, and an LED. The resistor serves to reduce the amount of current that hits
+            the LED, the button needs to
+            be held down to complete the circuit, and the LED serves several functions. For one, it's a diode, which
+            means it ensures that the current can only
+            flow in one direction. Additionally, it's an actuator that will easily notify the user that the circuit is
+            complete and working properly.
+        </p>
+    </div>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <figure class="image is-3by4-width">
+                <img src="img/correctLayout.JPG">
+            </figure>
+        </div>
+        <div class="column">
+            <figure class="image is-3by4-width">
+                <img src="img/correctLayoutPress.JPG">
+            </figure>
+        </div>
+    </div>
+
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5 ml-5"><strong>Series Circuits</strong></h2>
+        <p class="mx-5">This was the next circuit that the book recommended to try out. This circuit is very similar to
+            the last, except that
+            there are now two buttons instead of one. This is a "Series Circuit," which is basically a linear circuit
+            where the components come
+            one after the other. Electricity will only flow through a circuit when it's complete; if there's not a
+            complete path from positive to ground,
+            nothing will flow through the circuit. In this example, both of the buttons need to be held down at the same
+            time to activate the LED. Even if one
+            of the buttons was placed after the LED, it would still need to be held down, as nothing would flow through
+            the circuit until it was complete.
+        </p>
+    </div>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <figure class="image is-3by4-width">
+                <img src="img/seriesCircuit.JPG">
+            </figure>
+        </div>
+        <div class="column">
+            <figure class="image is-3by4-width">
+                <img src="img/seriesCircuitPress.JPG">
+            </figure>
+        </div>
+    </div>
+
+
+    <hr>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5"><strong>Parallel Circuits</strong></h2>
+            <p>The last part of this chapter walked through the steps to create a "Parallel Circuit," which is the
+                counterpart to
+                "Series Circuits." In a "Parallel Circuit," there are multiple ways for there to be a complete path from
+                start to end.
+                Electricity will take the path of least resistance, so in the end, it will only choose one route to take
+                through the circuit. This
+                example features two buttons and an LED like the last example, but it's wired in a way that allows for
+                either button to be pressed in order to
+                complete it.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-9by16-width">
+                <img src="img/parallelCircuit.gif">
+            </figure>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5"><strong>In Conclusion...</strong></h2>
+        <p>Working with the Breadboard was a little difficult at first. There were times where I'd mistakenly place a
+            wire in
+            the wrong row, test out the circuit, and it wouldn't work. At these points, I'd look over the board, notice
+            the silly mistake, and fix it. These
+            hiccups were never detrimental, and they were easily fixed. However, I'm worried that in the future, when
+            circuits get much more complex, debugging my
+            mistakes will be equally difficult. Additionally, placing components on the Breadboard feels very "loose,"
+            you just need to place the wire into the square
+            holes; there's no satisfying "snap" or feedback to notify you that the component is properly in place.
+            Although I haven't tried it, if you shook or tilted the
+            Breadboard, the components would just fall out, there's nothing holding them in place. If someone wanted to
+            get serious with an Arduino, I'm certain they would use
+            the soldering model, but that has its own issues. The current Breadboard setup allows for easy
+            modifications, it's quite easy to rearrange and remove components.
+            Soldering components onto a board would be much more stable, but it's also more difficult to fix mistakes.
+            Using a Breadboard for the learning process
+            is definitely the correct choice here, but it's still annoying when I bump my desk.
+        </p>
+
+        <div class="columns mt-5">
+            <div class="column">
+                <a href="./post1.html">
+                    <div class="nav-button">&lt Previous</div>
+                </a>
+            </div>
+            <div class="column">
+                <a href="./post3.html">
+                    <div class="nav-button">Next &gt</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer has-background-black">
+        <hr class="has-background-dark">
+        &copy 2023 Colby Heaton All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>

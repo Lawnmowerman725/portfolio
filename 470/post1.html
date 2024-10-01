@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        .controls {
+            text-align: center;
+        }
+
+        .rounded {
+            border-radius: 25px;
+        }
+
+        * {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 300;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 2.3rem;
+        }
+
+        p,
+        a,
+        li {
+            font-size: 1.4rem;
+        }
+
+        div>.width-image {
+            height: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10%;
+            display: block;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .left-text {
+            text-align: left;
+        }
+
+        h1.center-text,
+        h1.left-text {
+            font-size: 1.6rem;
+        }
+
+        p.center-text,
+        li.center-text,
+        p.left-text,
+        li.left-text,
+        ul.left-text {
+            font-size: 1.2rem;
+        }
+
+        .center-button {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            position: relative;
+            bottom: 0;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .center-game {
+            width: 1080px;
+            height: 630px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .center-game {
+                width: 90vw;
+                height: 52.5vw;
+            }
+        }
+
+        div.post-header:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        div.post-header {
+            background-color: #f0f0f0;
+        }
+
+        .is-3by4-width {
+            width: 360px;
+            height: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-4by3-width {
+            width: 480px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-9by16-width {
+            width: 360px;
+            height: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .is-16by9-width {
+            width: 640px;
+            height: 360px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .large-margin {
+            width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        @media screen and (max-width: 1280px) {
+            .large-margin {
+                width: 90vw;
+            }
+        }
+
+        a.navbar-text {
+            color: white;
+            background-color: hsl(0, 0%, 4%);
+            transition: 0.4s;
+        }
+
+        a.navbar-text:hover {
+            color: black;
+            background-color: white;
+        }
+
+        a>img {
+            transition: 0.4s;
+            width: 230px;
+            margin-left: 3vw;
+        }
+
+        a>img:hover {
+            width: 240px;
+        }
+
+        .top-element {
+            padding-top: 7rem;
+        }
+
+        .nav-button:hover {
+            background-color: #f8f8f8;
+            box-shadow: 10px 10px #f0f0f0;
+        }
+
+        .nav-button {
+            background-color: #f0f0f0;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 20px;
+            color: #222;
+            font-weight: 600;
+        }
+    </style>
+
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../images/favicon-16x16.png" sizes="16x16" />
+</head>
+
+<body>
+    <nav class="navbar is-fixed-top has-text-light has-background-black" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="../index.html">
+                <img src="../images/name.png">
+            </a>
+
+            <a role="button" class="navbar-burger navbar-text" aria-label="menu" aria-expanded="false"
+                data-target="hamburger-target">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="hamburger-target" class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item has-dropdown is-hoverable">
+                    <a class="navbar-link navbar-text is-arrowless py-5">
+                        Projects
+                    </a>
+
+                    <div class="navbar-dropdown is-right">
+                        <a class="navbar-item" href="../plague/index.html">
+                            Plague
+                        </a>
+                        <a class="navbar-item" href="../prism-planet/index.html">
+                            Prism Planet
+                        </a>
+                        <a class="navbar-item" href="../scribble-sprint/index.html">
+                            Scribble Sprint
+                        </a>
+                        <a class="navbar-item" href="../tgwn/index.html">
+                            The Game Without a Name
+                        </a>
+                    </div>
+
+
+                </div>
+                <a href="../470/index.html" class="navbar-item navbar-text">
+                    IGME-470 Blog
+                </a>
+                <a href="//github.com/clh5602/" class="navbar-item navbar-text">
+                    Github
+                </a>
+                <a href="../resume.html" class="navbar-item navbar-text">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mx-6 top-element mb-0">
+        <a href="./index.html">
+            <ul class="ml-5">Back to Blog Posts</ul>
+        </a>
+        <h1 class="has-text-black px-6 pt-4 is-size-1 has-text-centered"><u>Homework 0: Introduction and Setup</u></h1>
+        <h3 class="has-text-black pb-6 is-size-4 has-text-centered">September 2, 2023</h3>
+        <p class="has-text-black px-5">
+            Welcome to my first blog post of IGME-470! Over the course of this blog, I'll document my learning journey
+            as I work through the material in this class. This homework assignment was relatively simple - after
+            receiving the Arduino Starter Kit in the mail, the first chapter in the book walked through the
+            process of setting up our Arduino environment, while also deploying our first program.</p>
+    </div>
+
+    <hr>
+
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5"><strong>Punchin' Some Plastic</strong></h2>
+            <p>After a brief introduction to the components included in the starter kit, the book had me assemble a
+                miniature plastic table.
+                It reminded me of setting up a board game after first opening the box - punching out the components from
+                a larger sheet. The twist here
+                is that we actually need to use the large sheet - a few of the components served as legs for this table,
+                and shortly after, I had attached
+                the Arduino and Breadboard to the plastic piece. Having the two main components being physically
+                connected is much more convenient than the alternative.
+
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3-width">
+                <img src="img/plasticBoard.JPG">
+            </figure>
+        </div>
+    </div>
+    <hr>
+    <figure class="image is-4by3-width mt-6 mb-2">
+        <img src="img/arduinoBreadboard.JPG">
+    </figure>
+    <h4 class="has-text-black pb-6 is-size-5 has-text-centered">The final product!</h4>
+    <hr>
+    <div class="columns mx-6 mt-6 mb-0">
+        <div class="column">
+            <h2 class="has-text-black is-size-3 mb-5"><strong>Blinking Beautifully</strong></h2>
+            <p>Now that the components were properly placed, it was time to ensure that the Arduino itself actually
+                worked. I was nervous about this part,
+                even though I didn't do anything wrong. There's always the chance that something bad could've happened
+                during shipping or the like. Nevertheless,
+                I downloaded the Arduino IDE, connected the board to my PC (I saw a green light, so I knew the board had
+                power. That was a good sign!), loaded up
+                the "Blink" starter program, and deployed it to my Arduino. There was no immediate change - it turns out
+                that my Arduino already had that exact
+                program installed. I changed some values within the program to make the light blink faster, deployed the
+                program again, and within an instant, the
+                orange LED began to flash quicker.
+            </p>
+        </div>
+        <div class="column">
+            <figure class="image is-16by9-width">
+                <img src="img/arduinoBlinkIDE.png">
+            </figure>
+        </div>
+    </div>
+    <hr>
+    <figure class="image is-9by16-width mt-6 mb-2">
+        <img src="img/blinkingLight.gif">
+    </figure>
+    <h4 class="has-text-black pb-6 is-size-5 has-text-centered">Check out that orange light. Flashing pretty quickly,
+        huh?</h4>
+    <hr>
+
+    <div class="mx-6 my-6 mb-0">
+        <h2 class="has-text-black is-size-3 mb-5"><strong>In Conclusion...</strong></h2>
+        <p>I'm excited to get into the nitty-gritty of this class. Physical computing seems like an integral skill to
+            know in this field,
+            but I think I'm more excited about the hobbyist aspect of this course. I'm already imagining cool personal
+            projects I could work on
+            with an Arduino or equivalent. At this moment, I'm very interested in the Arduino IDE. Once we start working
+            with a variety of sensors,
+            I imagine the magic will truly happen within the software side of these projects.
+        </p>
+
+        <div class="columns mt-5">
+            <div class="column">
+            </div>
+            <div class="column">
+                <a href="./post2.html">
+                    <div class="nav-button">Next &gt</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer has-background-black">
+        <hr class="has-background-dark">
+        &copy 2023 Colby Heaton All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Get all "navbar-burger" elements
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+
+            // Add a click event on each of them
+            $navbarBurgers.forEach(el => {
+                el.addEventListener('click', () => {
+
+                    // Get the target from the "data-target" attribute
+                    const target = el.dataset.target;
+                    const $target = document.getElementById(target);
+
+                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                    el.classList.toggle('is-active');
+                    $target.classList.toggle('is-active');
+
+                });
+            });
+
+        });
+    </script>
+</body>
+
+</html>
