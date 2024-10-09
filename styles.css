@@ -22,7 +22,7 @@ body {
     color: white;
     padding: 20px;
     box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
-    z-index: 1;
+    z-index: 100;
     display: flex;
     flex-direction: column;
     transition: transform 0.3s ease-in-out;
@@ -41,12 +41,14 @@ body {
     top: 20px;
     right: 20px;
     cursor: pointer;
-    display: none; /* Hide by default */
+    display: none;
+    /* Hide by default */
 }
 
 /* Header for mobile view */
 .mobile-header {
-    display: none; /* Initially hidden */
+    display: none;
+    /* Initially hidden */
     background-color: #333;
     color: white;
     padding: 10px 20px;
@@ -83,7 +85,8 @@ body {
     width: auto;
 }
 
-.sidebar-menu li a, .sidebar-menu li span {
+.sidebar-menu li a,
+.sidebar-menu li span {
     font-size: 14px;
     color: white;
     text-decoration: none;
@@ -92,13 +95,10 @@ body {
     transition: color 0.3s ease;
 }
 
-.sidebar-menu li a:hover {
-    color: #ed5c2f; /* Highlight color */
-}
-
 .nested-menu {
     list-style: none;
-    padding-left: 20px; /* Indentation for nested items */
+    padding-left: 20px;
+    /* Indentation for nested items */
 }
 
 .nested-menu li {
@@ -133,25 +133,112 @@ body {
 }
 
 .sidebar nav ul li a:hover {
-    color: #ffffff; /* Highlight color */
+    color: #ffffff;
+    /* Highlight color */
 }
 
 .dropdown a:hover {
     text-decoration: none;
 }
 
+/* Skill section */
+.skills-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.spacer {
+    flex-grow: 1; /* Spacer takes up the remaining space */
+}
+
+.column {
+    position: relative;
+    flex-grow: 2;
+    padding: 4rem;
+    background-color: #fafafa;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    z-index: 0;
+    min-width: 400px;
+}
+
+/* Skill bar */
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill p {
+    margin: 0;
+    font-size: 18px;
+}
+
+.progress-bar {
+    width: 100%;
+    background-color: #dddddd;
+    border-radius: 10px;
+    height: 10px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: #b4b4c5;
+    border-radius: 10px;
+}
+
 /* About Section Styling */
 .cut-in-bg {
     background-color: #fff;
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
-    padding: 5rem 1rem;
-    text-align: center;
+    text-align: left;
+    z-index: 4;
+    position: relative;
+}
+
+.top-margin {
     margin-top: 4rem;
+}
+
+.bottom-margin {
+    margin-bottom: 4rem;
+}
+
+.page-heading {
+    background-color: #fff;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    margin-top: 4rem;
+    font-size: 2.5rem;
+    display: inline-block;
+    padding-left: 10%;
+    padding-top: 1rem;
+    padding-right: 5rem;
+    padding-bottom: 1rem;
 }
 
 .cut-in-content {
     width: 80%;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
     margin: 0 auto;
+}
+
+#pdf-frame {
+    width: 700px;
+    margin: 5rem auto;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hori-flex {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    gap: 0rem;
+    justify-content: center;
+    align-items: center;
 }
 
 h2 {
@@ -162,11 +249,24 @@ h2 {
 
 .cut-in-bg p {
     font-size: 1.2rem;
+    line-height: 170%;
     max-width: 700px;
     margin: 0 auto;
 }
 
 /* Projects Section Styling */
+
+.right-aligned {
+    display: flex;
+    width: 70%;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.mirror {
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+}
 
 .project-list {
     display: block;
@@ -174,7 +274,8 @@ h2 {
 }
 
 .project-item {
-    background-color: rgba(255, 255, 255, 0.8); /* Slight transparency */
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Slight transparency */
     border-radius: 15px;
     overflow: hidden;
     width: 90%;
@@ -235,6 +336,14 @@ h2 {
     background-color: #868996;
 }
 
+.custom-pentagon {
+    width: 300px;
+    background-color: #ed5c2f;
+    aspect-ratio: 1/2;
+    clip-path: polygon(0 0, 80% 0, 100% 10%, 100% 100%, 0 100%);
+    /* Creates a pentagon-like shape with a cut-off corner */
+}
+
 /* Footer */
 footer {
     text-align: center;
@@ -242,6 +351,10 @@ footer {
     background-color: #222;
     color: white;
     margin-top: 2rem;
+}
+
+.self-photo {
+    margin-bottom: 1rem;
 }
 
 #animated-bg {
@@ -255,38 +368,58 @@ footer {
 
 /* Content section styles */
 .content {
-    margin-left: 250px; /* Leave space for the sidebar */
+    margin-left: 250px;
+    /* Leave space for the sidebar */
 }
 
 /* Sidebar for larger screens */
 @media (min-width: 769px) {
     .sidebar .close-btn {
-        display: none; /* Ensure close button is hidden on large screens */
+        display: none;
+        /* Ensure close button is hidden on large screens */
+    }
+}
+
+@media (max-width: 1443px) {
+    #about-spacer {
+        display: none;
+    }
+}
+
+@media (max-width: 1275px) {
+    #skills-spacer {
+        display: none;
     }
 }
 
 /* Responsive Design for Full-Width Items */
 @media (max-width: 768px) {
     .sidebar {
-        transform: translateX(-100%); /* Hidden off-screen by default */
-        width: 100%; /* Full width when shown */
+        transform: translateX(-100%);
+        /* Hidden off-screen by default */
+        width: 100%;
+        /* Full width when shown */
         box-shadow: none;
     }
 
     .mobile-header {
-        display: flex; /* Show the header with name and menu button */
+        display: flex;
+        /* Show the header with name and menu button */
     }
 
     .content {
-        margin-left: 0; /* Reset margin */
+        margin-left: 0;
+        /* Reset margin */
     }
 
     .sidebar.open {
-        transform: translateX(0); /* Slide in the sidebar */
+        transform: translateX(0);
+        /* Slide in the sidebar */
     }
 
     .sidebar .close-btn {
-        display: block; /* Ensure close button is hidden on large screens */
+        display: block;
+        /* Ensure close button is hidden on large screens */
     }
 }
 
@@ -302,5 +435,11 @@ footer {
 
     .sidebar {
         width: 100%;
+    }
+}
+
+@media (max-width: 1100px) {
+    #pdf-frame {
+        width: 90%;
     }
 }

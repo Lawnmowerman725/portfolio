@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colby Heaton</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,38 +27,167 @@
         <h1>Colby Heaton</h1>
         <nav>
             <ul class="sidebar-menu">
-                <li><a href="#about-me">About Me</a></li>
-                <li><a href="#resume">Resume</a></li>
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="https://github.com/clh5602/" target="_blank">GitHub</a></li>
                 <li><span>Game Development</span></li>
                 <ul class="nested-menu">
-                    <li><a href="#plague">Plague</a></li>
-                    <li><a href="#prism-planet">Prism Planet</a></li>
-                    <li><a href="#arcade-arena">Arcade Arena</a></li>
-                    <li><a href="#repentance">Repentance</a></li>
-                    <li><a href="#game-modding">Game Modding</a></li>
+                    <li><a href="plague.html">Plague</a></li>
+                    <li><a href="prism-planet.html">Prism Planet</a></li>
+                    <li><a href="arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="repentance.html">Repentance</a></li>
+                    <li><a href="game-modding.html">Game Modding</a></li>
                 </ul>
                 <li><span>Web Development</span></li>
                 <ul class="nested-menu">
-                    <li><a href="#word-wheel">Word Wheel Online</a></li>
-                    <li><a href="#jabber">jabber</a></li>
+                    <li><a href="word-wheel.html">Word Wheel Online</a></li>
+                    <li><a href="jabber.html">jabber</a></li>
                 </ul>
                 <li><span>Software Development</span></li>
                 <ul class="nested-menu">
-                    <li><a href="#badreads">Badreads</a></li>
-                    <li><a href="#truck-schedule">Truck Schedule Display</a></li>
+                    <li><a href="badreads.html">Badreads</a></li>
+                    <li><a href="truck-schedule.html">Truck Schedule Display</a></li>
                 </ul>
             </ul>
         </nav>
     </aside>
 
     <div class="content">
-        <section class="cut-in-bg">
-            <div class="cut-in-content">
-                <h2>About Me</h2>
-                <p>Hi, I'm [Your Name], a passionate game developer with a focus on creating unique and engaging game
-                    experiences. I specialize in game design, development, and project management. Explore my work
-                    below!
-                </p>
+        <h1 class="page-heading">About Me</h1>
+        
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2>Hello!</h2>
+                    <p>My name is <strong>Colby Heaton</strong> - thanks for checking out my portfolio! I'm a fourth-year student at the <strong>Rochester Institute of Technology</strong>, majoring in <strong>New Media Interactive Development</strong>, while pursuing minors in both <strong>Computer Science</strong> and <strong>Game Design and Development</strong>.
+                    </p>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" alt="Dithered, grayscale photo of Colby Heaton pointing at the screen." src="media/colby-fill.png">
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="column">
+                <h2>Languages</h2>
+                <div class="skill">
+                    <p>JavaScript / Node.js</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>HTML5 / CSS</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>GML</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Python</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>SQL</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 55%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>C++</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>C#</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Java</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 40%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="spacer" id="skills-spacer"></div>
+
+            <div class="column">
+                <h2>Software</h2>
+                <div class="skill">
+                    <p>Visual Studio</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Visual Studio Code</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>GitHub</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>GameMaker Studio 2</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Unity</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Adobe Photoshop</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Adobe Illustrator</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Microsoft Office Suite</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cut-in-bg bottom-margin">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2>Contact Info</h2>
+                    <ul>
+                        <li id="email">clh5602@rit.edu</li>
+                        <li id="phone">(570) 337-8385</li>
+                        <li id="location">Forksville, PA</li>
+                        <li id="linkedin"><a href="https://www.linkedin.com/in/colby-heaton-4a304721b/">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" alt="Dithered, grayscale photo of Colby Heaton holding a banana to his ear, like a telephone." src="media/colby-contact.png">
             </div>
         </section>
     </div>
