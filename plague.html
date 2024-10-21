@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colby Heaton</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./media/favicon.ico">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="animated-bg"></canvas>
+
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="https://github.com/clh5602/" target="_blank">GitHub</a></li>
+                <li><span>Game Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="plague.html">Plague</a></li>
+                    <li><a href="prism-planet.html">Prism Planet</a></li>
+                    <li><a href="arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="repentance.html">Repentance</a></li>
+                    <li><a href="game-modding.html">Game Modding</a></li>
+                </ul>
+                <li><span>Web Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="word-wheel.html">Word Wheel Online</a></li>
+                    <li><a href="jabber.html">jabber</a></li>
+                </ul>
+                <li><span>Software Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="badreads.html">Badreads</a></li>
+                    <li><a href="truck-schedule.html">Truck Schedule Display</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <h1 class="page-heading">Plague</h1>
+
+        <div class="center-game-wrapper top-margin">
+            <div class="center-game">
+                <iframe src="https://www.youtube-nocookie.com/embed/ACDBx8MekcA?si=8guxZRmFizH_iE50" title="Plague"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content">
+                <h2>Quick Info</h2>
+                <ul class="standard-list">
+                    <li><em>Released:</em> April 2023</li>
+                    <li><em>Platform:</em> PC</li>
+                    <li><em>Genre:</em> RPG, Dungeon Crawler</li>
+                    <li><em>Software:</em> GameMaker Studio 2, GitHub, Google Drive</li>
+                    <li><em>Skills:</em> Teamwork, AGILE, Programming, Game Design, Data Abstraction, CSV Parsing</li>
+                    <li><em>Awards:</em> Best Design, RIT Game Dev Club 2022 Halloween Jam</li>
+                    <li><em>Development Time:</em>7 Months</li>
+                    <li><a target="_blank" href="https://lawnmowerman725.itch.io/plague">Download Game &#x2934;</a></li>
+                    <li><a target="_blank" href="https://github.com/Lawnmowerman725/plague">Source Code &#x2934;</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="column">
+                <h2>Overview</h2>
+                <p class="small-text-p"><em>Plague</em> began development in October 2022 as a submission in the <em>RIT
+                        Game Dev Club's
+                        Halloween 2022 Game Jam</em>, where entrants were tasked with creating a game over the course of
+                    48 hours based on the theme "Decay". I worked alongside one of my friends to develop the basic
+                    prototype of <em>Plague</em>, which ultimately won in the <strong>Best Design</strong> category.</p>
+                <p class="small-text-p">After the Jam, my friend and I decided to continue development. Our new goal was
+                    to submit an application to <a href="https://www.rit.edu/simonecenter/magic-maker-program"
+                        target="_blank">RIT's Magic Maker Program</a> - we thought that <em>Plague</em> had a lot of
+                    potential, and the program would allow us to dedicate our summer towards making it the best it could
+                    be.</p>
+                <p class="small-text-p">During the spring semester, we spent most of our free time on creating a
+                    vertical slice to submit to the program. We wrote design documents, communicated design ideas, and
+                    met after classes in the open computer lab to work. My partner handled most of the sprite work, and
+                    he composed the game's soundtrack. I was responsible for the game's <strong>script</strong>, as well
+                    as <strong>level design</strong>,
+                    <strong>battle mechanics</strong>, and <strong>3D rendering</strong>.
+                </p>
+            </div>
+
+            <div class="spacer" id="skills-spacer"></div>
+
+            <div class="column dark-background">
+                <div class="gallery-wrapper">
+                    <img src="media/plague-1.png" alt="">
+                    <img src="media/plague-3.png" alt="">
+                    <img src="media/plague-4.png" alt="">
+                    <img src="media/plague-8.png" alt="">
+                    <img src="media/plague-5.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="cut-in-bg bottom-margin">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2>Rendering the Dungeon</h2>
+                    <p class="small-text-p">When creating the original idea for <em>Plague</em>, I knew I wanted the
+                        game to be a <strong>first-person dungeon crawler</strong>. It's a genre that you don't really
+                        see nowadays, and
+                        I always wondered how I would go about programming the graphics.
+                    </p>
+                    <p class="small-text-p"><em>Plague</em> was developed in <strong>GameMaker Studio 2</strong>, which
+                        does <strong>not</strong> natively support 3D graphics. So, I had to "cheat" a little to make
+                        the graphics work - it's not true 3D. The dungeons themselves are represented by a <strong>2D array of
+                        structs</strong>. These structs contain info about the wall, floor, and ceiling tiles that comprise the dungeon, such as what sprite they should use, and what should happen if the player attempts to step on that tile (battle? treasure? nothing?). The player's current location is a coordinate in the dungeon array.
+                    </p>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <div class="cut-in-vertical-images">
+                    <img class="self-photo" src="media/plague-graphics.jpg">
+                    <img class="self-photo" src="media/plague-graphic-rotates.jpg">
+                    <img class="self-photo" src="media/plague-graphics.gif">
+                </div>
+
+            </div>
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2>Hello!</h2>
+                    <p>My name is <strong>Colby Heaton</strong> - thanks for checking out my portfolio! I'm a
+                        fourth-year student at the <strong>Rochester Institute of Technology</strong>, majoring in
+                        <strong>New Media Interactive Development</strong>, while pursuing minors in both
+                        <strong>Computer Science</strong> and <strong>Game Design and Development</strong>.
+                    </p>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" alt="Dithered, grayscale photo of Colby Heaton." src="media/colby-about.png">
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animation.js"></script>
+</body>
+
+</html>

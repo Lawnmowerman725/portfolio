@@ -152,17 +152,37 @@ body {
 }
 
 .spacer {
-    flex-grow: 1; /* Spacer takes up the remaining space */
+    flex: 1; /* Spacer takes up the remaining space */
 }
 
 .column {
     position: relative;
-    flex-grow: 2;
+    flex: 3;
     padding: 4rem;
     background-color: #fafafa;
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
     z-index: 0;
     min-width: 400px;
+}
+
+.gallery-wrapper {
+    text-align: center;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gallery-wrapper *:not(:last-child) {
+    margin-bottom: 3rem;
+}
+
+.column img {
+    width: 100%;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dark-background {
+    background-color: #333 !important;
 }
 
 /* Skill bar */
@@ -309,20 +329,6 @@ h2 {
     margin-bottom: 1.5rem;
 }
 
-.tags {
-    margin: 1rem 0;
-}
-
-.tag {
-    display: inline-block;
-    background-color: #b1b5c7;
-    color: white;
-    padding: 0.3rem 0.6rem;
-    border-radius: 4px;
-    font-size: 1rem;
-    margin: 0.2rem;
-}
-
 .btn {
     text-decoration: none;
     color: white;
@@ -353,8 +359,17 @@ footer {
     margin-top: 2rem;
 }
 
+.cut-in-vertical-images {
+    display: flex;
+    width: 256px;
+    padding: 0;
+    flex-direction: column;
+}
+
 .self-photo {
     margin-bottom: 1rem;
+    width: 256px;
+    height: auto;
 }
 
 #animated-bg {
@@ -364,6 +379,77 @@ footer {
     z-index: -1;
     width: 100%;
     height: 100%;
+}
+
+/* Wrapper for centering the video and limiting its max width */
+.center-game-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.center-game {
+    position: relative;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio (9/16 * 100) */
+    height: 0;
+}
+
+/* Responsive iframe */
+.center-game iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.standard-list {
+    list-style-type: none;
+}
+
+.standard-list > li {
+    display: flex;
+    align-items: center;
+}
+
+.standard-list > li:not(:last-child) {
+    margin-bottom: 8px;
+}
+
+.standard-list > li > img, .standard-list > li > em {
+    margin-right: 0.5rem;
+}
+
+.standard-list > li > a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: #333;
+}
+
+.standard-list > li > a:hover {
+    color: #aaa;
+}
+
+p.small-text-p {
+    line-height: 2em;
+    font-size: 1em;
+}
+
+p a:hover {
+    color: #868996;
+}
+
+p a {
+    color: #333;
+}
+
+.small-text-p:not(:first-of-type) {
+    margin-top: 2rem;
 }
 
 /* Content section styles */
@@ -377,6 +463,10 @@ footer {
     .sidebar .close-btn {
         display: none;
         /* Ensure close button is hidden on large screens */
+    }
+
+    .center-game-wrapper {
+        width: 60%;
     }
 }
 
