@@ -406,6 +406,17 @@ footer {
     margin-right: auto;
 }
 
+#shrink-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    transform-origin: 0 0; /* Ensures transformation starts at top-left */
+    zoom: 0.5; /* Adjust this value to zoom out (0.5 = 50% of the size) */
+}
+
 .center-game {
     position: relative;
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
@@ -413,6 +424,11 @@ footer {
     padding-bottom: 56.25%;
     /* 16:9 aspect ratio (9/16 * 100) */
     height: 0;
+}
+
+#shrink-iframe-parent {
+    padding-bottom: 59.70% !important;
+    background-color: #fff;
 }
 
 /* Responsive iframe */
