@@ -48,6 +48,8 @@ body {
 /* Header for mobile view */
 .mobile-header {
     display: none;
+    position: fixed;
+    width: 100%;
     /* Initially hidden */
     background-color: #333;
     color: white;
@@ -426,6 +428,13 @@ footer {
     height: 0;
 }
 
+.under-frame-disclaimer {
+    text-align: center;
+    margin-top: 0.5rem;
+    font-weight: 400;
+    font-size: 1rem;
+}
+
 #shrink-iframe-parent {
     padding-bottom: 59.70% !important;
     background-color: #fff;
@@ -474,11 +483,11 @@ p.small-text-p {
     font-size: 1em;
 }
 
-p a:hover {
+p a:hover, h3 a:hover {
     color: #868996;
 }
 
-p a {
+p a, h3 a {
     color: #333;
 }
 
@@ -536,11 +545,16 @@ p a {
 
     .mobile-header {
         display: flex;
+        margin-bottom: 5rem;
+        z-index: 100;
+        box-shadow: 0 8px 8px rgba(0, 0, 0, 0.2);
+        
         /* Show the header with name and menu button */
     }
 
     .content {
         margin-left: 0;
+        padding-top: 4rem;
         /* Reset margin */
     }
 
