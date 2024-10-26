@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colby Heaton</title>
+    <title>Prism Planet - Colby Heaton</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="./media/favicon.ico">
     <!-- Google Fonts -->
@@ -86,12 +86,28 @@
                 <h2>Overview</h2>
                 <p class="small-text-p"><em>Prism Planet</em> was developed over the span of several weeks for a class
                     project. This was my first time really digging into <strong>Unity</strong>, so I used this
-                    opportunity to the fullest - I wanted to see what set it apart from other engines. At the time of
-                    development, I had little to no 3D development experience, and was looking forward to trying it out
-                    - however, we were supposed to create a <strong>Unity 2D</strong> Project for this assignment.
-                    Still, every game element used 3D coordinates in a 3D environment, it just meant the camera was
+                    opportunity to the fullest - I wanted to see what set it apart from other engines. Additionally, I
+                    had little to no experience in 3D development, and this project would serve as an introduction to
+                    making 3D games. Although <em>Prism Planet</em> is a <strong>Unity 2D</strong>
+                    project, every game element uses 3D coordinates in a 3D environment, it just means the camera is
                     static and orthographic.</p>
-                <p class="small-text-p">This assignment tasked us with creating an arcade-style SHMUP to showcase things we discussed in class, such as collision detection and vector-based movement. <em>Prism Planet</em> is heavily inspired by the arcade game <em><a target="_blank" href="https://en.wikipedia.org/wiki/Defender_(1981_video_game)">Defender</a></em></p>
+                <p class="small-text-p">This assignment tasked us with creating an arcade-style SHMUP to showcase things
+                    we discussed in class, such as collision detection and vector-based movement. <em>Prism Planet</em>
+                    is heavily inspired by the arcade game <em><a target="_blank"
+                            href="https://en.wikipedia.org/wiki/Defender_(1981_video_game)">Defender</a></em>, but with
+                    a few twists I added to "make it my own". For one, the game does not have a traditional lives
+                    system. Instead, each round has a 60 second time limit; taking damage decreases your remaining time,
+                    while destroying enemies grants some time back. With this global time limit, the game really
+                    encourages the player to dispatch enemies quickly - it rewards those who play efficiently without
+                    making sloppy mistakes. To emphasize this playstyle, I implemented a combo system. Your combo
+                    increases everytime you defeat an enemy, but it will reset to zero if you go too long without
+                    dispatching a target. Higher combos grant more points and time when defeating enemies, so you're
+                    incentivized to keep your combo up to increase playtime.</p>
+                <p class="small-text-p">
+                    This was not a group assignment, and as such, I was the sole developer of this project. Aside from
+                    the font, I created every asset and programmed the game's logic. I used Blender to model the planet,
+                    and created the ship and enemy sprites using GameMaker Studio 2's sprite editor.
+                </p>
             </div>
 
             <div class="spacer" id="skills-spacer"></div>
@@ -107,56 +123,7 @@
 
         <section class="cut-in-bg bottom-margin">
             <div class="cut-in-content hori-flex">
-                <div>
-                    <h2>Rendering the Dungeon</h2>
-                    <p class="small-text-p">When creating the original idea for <em>Plague</em>, I knew I wanted the
-                        game to be a <strong>first-person dungeon crawler</strong>. It's a genre that you don't really
-                        see nowadays, and
-                        I always wondered how I would go about programming the graphics.
-                    </p>
-                    <p class="small-text-p"><em>Plague</em> was developed in <strong>GameMaker Studio 2</strong>, which
-                        does <strong>not</strong> natively support 3D, so I had to "cheat" a little to make
-                        the graphics work - it's not true 3D. The dungeons themselves are represented by a <strong>2D
-                            array of
-                            structs</strong>. These structs contain info about the wall, floor, and ceiling tiles that
-                        comprise the dungeon, such as what sprite they should use, and what should happen if the player
-                        attempts to step on that tile (battle? treasure? nothing?). The player's current location is a
-                        coordinate in the dungeon array.
-                    </p>
-                    <p class="small-text-p"><strong>GameMaker Studio 2</strong> has a built-in function that accepts a
-                        sprite
-                        and four (x, y) coordinates as parameters - this function will then draw the sprite on screen,
-                        with the sprite's corners being placed at the provided coordinates. When rendering the
-                        dungeon, I iterate through the tiles that are in the player's view, and check to see what
-                        location they are in
-                        with respect to the player (transforming from world coords to local coords). Then, depending on
-                        where these tiles are
-                        located, they are drawn at set coordinates defined by the top image above. For the turning
-                        animation, there is only one in between frame, and the set coordinates for that are shown in the
-                        middle
-                        image.</p>
-                    <p class="small-text-p">This solution worked for the time being, but I do not think it is ideal. The
-                        animations are choppy,
-                        as there are only a few set locations on screen that the walls can be displayed. Additionally,
-                        some players may experience motion sickness while playing due to the unnatural movement.
-                        <em>Plague</em>
-                        is still under development, and my current task is reworking the rendering engine to use
-                        industry
-                        standards - projection
-                        matrixes and all that fun stuff. The current plan is to use raycasting to determine which tiles
-                        are in view, then using perspective projection to map 3D world coordinates to 2D screen
-                        coordinates.
-                    </p>
-                    <p class="small-text-p">The file containing most of the rendering code can be found <a
-                            href="https://github.com/Lawnmowerman725/plague/blob/main/scripts/scr_drawDungeon/scr_drawDungeon.gml"
-                            target="_blank">here</a>.</p>
-                </div>
-                <div class="spacer cut-in-with-vertical-images"></div>
-                <div class="cut-in-vertical-images">
-                    <img class="self-photo" src="media/plague-graphics.jpg">
-                    <img class="self-photo" src="media/plague-graphic-rotates.jpg">
-                    <img class="self-photo" src="media/plague-graphics.gif">
-                </div>
+
 
             </div>
         </section>
