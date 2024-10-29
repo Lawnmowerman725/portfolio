@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repentance - Colby Heaton</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./media/favicon.ico">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="animated-bg"></canvas>
+
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="https://github.com/clh5602/" target="_blank">GitHub</a></li>
+                <li><span>Game Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="plague.html">Plague</a></li>
+                    <li><a href="prism-planet.html">Prism Planet</a></li>
+                    <li><a href="arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="repentance.html">Repentance</a></li>
+                    <li><a href="game-modding.html">Game Modding</a></li>
+                </ul>
+                <li><span>Web Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="word-wheel.html">Word Wheel Online</a></li>
+                    <li><a href="jabber.html">jabber</a></li>
+                </ul>
+                <li><span>Software Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="badreads.html">Badreads</a></li>
+                    <li><a href="truck-schedule.html">Truck Schedule Display</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <h1 class="page-heading">Repentance</h1>
+
+        <div class="center-game-wrapper top-margin">
+            <div class="center-game">
+                <iframe src="https://www.youtube.com/embed/vytEMAasZRk?si=LSZbvxQ0Y8yHRAXN" title="Repentance"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content">
+                <h2>Quick Info</h2>
+                <ul class="standard-list">
+                    <li><em>Released:</em> October 2021</li>
+                    <li><em>Platform:</em> PC</li>
+                    <li><em>Genre:</em> 2D Platformer, Action</li>
+                    <li><em>Software:</em> GameMaker Studio 2</li>
+                    <li><em>Skills:</em> Idea Creation, Task Prioritization, Asset Creation, Solo Dev</li>
+                    <li><em>Awards:</em> Honorable Mention, RIT Game Dev Club 2021 Halloween Jam</li>
+                    <li><em>Development Time:</em>26 hours</li>
+                    <li><a target="_blank" href="https://lawnmowerman725.itch.io/repentance">Download Game &#x2934;</a>
+                    </li>
+                    <li><a target="_blank" href="https://github.com/clh5602/repentance">Source Code &#x2934;</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="column">
+                <h2>Overview</h2>
+                <p class="small-text-p">
+                    My freshman year of college was simultaneously the most exciting time of my life and the most
+                    tumultuous; it was a time of discovery, both of myself and of the world around me. RIT has a very
+                    large Game Design and Development scene, which had always been a hobby of mine. My high school was
+                    located in a rural town that wasn't very "tech-y", so meeting people at college who were as
+                    passionate about the subject as I am was absolutely wonderful.
+                </p>
+                <p class="small-text-p">
+                    I would later join the RIT Game Dev Club, which hosts a <strong>Game Jam</strong> once a semester.
+                    For those unaware, a Game Jam is a competition in which teams or individuals develop video games
+                    from scratch within an alloted timespan, usually based around a given theme. During my first
+                    semester, the club's Game Jam was hosted on Halloween weekend - we had 48 hours to create a game
+                    themed around <em>sacrifice</em>.
+                </p>
+                <p class="small-text-p">
+                    I immediately began brainstorming ideas, and came up with <em>Repentance</em>. You play as a soul
+                    with a variety of abilities who must escape Heck with the goal of being reincarnated. I originally
+                    planned for the game to have nine levels (themed around the nine layers of Hell), but I only had
+                    time to implement three. The main gimmick of the game revolves around the checkpoint system; in
+                    order to activate checkpoints between the levels, you must make a deal with the devil, and give up
+                    one of your abilities permanently. You can choose to give up your ability to jump, run, shoot
+                    projectiles, and more... or, you can risk keeping your abilities, but returning to the beginning of
+                    the game should you perish. It was challenging to design levels that could be completed no matter
+                    what abilities you lost, but it was a satisfying problem to solve. I think that mechanic was a
+                    pretty awesome way to implement the <em>sacrifice</em> theme, successfully tying it into both the
+                    narrative and the gameplay.
+                </p>
+                <p class="small-text-p">
+                    Ultimately, <em>Repentance</em> was an honorable mention in the rewards ceremony. I was satisfied
+                    with the results, especially for a freshman who had not yet taken a game design course. I still hold
+                    this project in decently high regard - it represents the first time I really developed a game on my
+                    own from start to finish, and some ideas from development stick with me to this day. I would love to
+                    revisit this project in the future with all the skills I learned throughout college, but that's for
+                    another time.
+                </p>
+            </div>
+
+            <div class="spacer" id="skills-spacer"></div>
+
+            <div class="column dark-background gallery-wrapper-wrapper">
+                <div class="gallery-wrapper">
+                    <img src="media/repentance-1.png" alt="">
+                    <img src="media/repentance-2.png" alt="">
+                    <img src="media/repentance-3.png" alt="">
+                    <img src="media/repentance-4.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="cut-in-bg bottom-margin">
+            <div class="cut-in-content hori-flex">
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animation.js"></script>
+</body>
+
+</html>

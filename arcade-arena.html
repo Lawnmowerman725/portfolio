@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade Arena - Colby Heaton</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./media/favicon.ico">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="animated-bg"></canvas>
+
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="https://github.com/clh5602/" target="_blank">GitHub</a></li>
+                <li><span>Game Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="plague.html">Plague</a></li>
+                    <li><a href="prism-planet.html">Prism Planet</a></li>
+                    <li><a href="arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="repentance.html">Repentance</a></li>
+                    <li><a href="game-modding.html">Game Modding</a></li>
+                </ul>
+                <li><span>Web Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="word-wheel.html">Word Wheel Online</a></li>
+                    <li><a href="jabber.html">jabber</a></li>
+                </ul>
+                <li><span>Software Development</span></li>
+                <ul class="nested-menu">
+                    <li><a href="badreads.html">Badreads</a></li>
+                    <li><a href="truck-schedule.html">Truck Schedule Display</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <h1 class="page-heading">Arcade Arena</h1>
+
+        <div class="center-game-wrapper top-margin">
+            <div class="center-game">
+                <iframe src="https://www.youtube.com/embed/GxB35T0OQgA?si=nXxJpkKnSQ76tHkG" title="Arcade Arena"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content">
+                <h2>Quick Info</h2>
+                <ul class="standard-list">
+                    <li><em>Released:</em> April 2024</li>
+                    <li><em>Platform:</em> Mobile (Android)</li>
+                    <li><em>Genre:</em> Tycoon, Business Simulator</li>
+                    <li><em>Software:</em> VS Code, Android Studio</li>
+                    <li><em>Skills:</em> Flutter, Dart</li>
+                    <li><em>Development Time:</em>2 weeks</li>
+                    <li><a target="_blank" href="https://github.com/clh5602/arcade-arena">Source Code &#x2934;</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="column">
+                <h2>Overview</h2>
+                <p class="small-text-p">
+                </p>
+            </div>
+
+            <div class="spacer" id="skills-spacer"></div>
+
+            <div class="column dark-background gallery-wrapper-wrapper">
+                <div class="gallery-wrapper">
+                    <img src="media/arcade-arena-1.png" alt="">
+                    <img src="media/arcade-arena-3.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="cut-in-bg bottom-margin">
+            <div class="cut-in-content hori-flex">
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animation.js"></script>
+</body>
+
+</html>
