@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arduino Projects - Colby Heaton</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/x-icon" href="../media/favicon.ico">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="animated-bg"></canvas>
+
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="https://github.com/lawnmowerman725/" target="_blank">GitHub</a></li>
+                <li><span>Projects</span></li>
+                <ul class="nested-menu">
+                    <li><a href="../overboard.html">Overboard!</a></li>
+                    <li><a href="../plague.html">Plague</a></li>
+                    <li><a href="../arduino/">Arduino Projects</a></li>
+                    <li><a href="../prism-planet.html">Prism Planet</a></li>
+                    <li><a href="../arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="../repentance.html">Repentance</a></li>
+                    <li><a href="../game-modding.html">Game Modding</a></li>
+                    <li><a href="../documentation.html">Technical Documentation</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <h1 class="page-heading">Arduino Projects</h1>
+
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content">
+                <p class="margin-bottom top-margin">My foray into the world of physical computing began with using an Arduino in my college class <em>IGME 470: Physical Computing and Alternative Interfaces</em>. This class taught me the basics of circuitry and the powerful abilities of customizable microcontrollers, especially when interacting with a digital environment. Below, you will find some of my Arduino projects, most of which include a custom-built application or game to showcase their capabilities.</p>
+            </div>
+        </section>
+
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2 class="no-margin">The Tripad</h2>
+                    <p><em>Physical Movement, p5.js Game, Custom Interface</em></p>
+                    <p class="margin-bottom top-margin">A floor-pad type controller that allows for physical movement in
+                        a virtual space.</p>
+                    <a href="./project4.html"><button>See More</button></a>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" src="./img/project4Sketch.png">
+            </div>
+        </section>
+        <section class="skills-section">
+            <div class="column short">
+
+            </div>
+        </section>
+        <section class="cut-in-bg ">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2 class="no-margin">Four Seasons Snow Globe</h2>
+                    <p><em>Temperature Sensor, Tilt Sensor, p5.js Application</em></p>
+                    <p class="margin-bottom top-margin">An interactive snow globe that changes scenery with the
+                        temperature of the Arduino.</p>
+                    <a href="./project3.html"><button>See More</button></a>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" src="./img/project3Idea.png">
+            </div>
+        </section>
+        <section class="skills-section">
+            <div class="column short">
+
+            </div>
+        </section>
+        <section class="cut-in-bg ">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2 class="no-margin">The FlashBox</h2>
+                    <p><em>Light Sensor, Piezo Speaker, p5.js Game, Custom Interface</em></p>
+                    <p class="margin-bottom top-margin">A flashlight controller that senses light values and outputs
+                        auditory feedback via the piezo.</p>
+                    <a href="./project2.html"><button>See More</button></a>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" src="./img/project2Sketch1.png">
+            </div>
+        </section>
+        <section class="skills-section">
+            <div class="column short">
+
+            </div>
+        </section>
+        <section class="cut-in-bg bottom-margin">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <h2 class="no-margin">Plant Interface</h2>
+                    <p><em>Light Sensor, DC Motor</em></p>
+                    <p class="margin-bottom top-margin">An autonomous machine that senses light exposure and notifies
+                        the room when the plant needs shade.</p>
+                    <a href="./project1.html"><button>See More</button></a>
+                </div>
+                <div id="about-spacer" class="spacer"></div>
+                <img class="self-photo" src="./img/project1Sketch.png">
+            </div>
+        </section>
+    </div>
+
+
+
+    <script src="../script.js"></script>
+    <script src="../animation.js"></script>
+</body>
+
+</html>

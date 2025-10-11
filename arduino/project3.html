@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Colby Heaton - IGME-470 Blog</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/x-icon" href="../media/favicon.ico">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="animated-bg"></canvas>
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="../index.html">About Me</a></li>
+                <li><a href="../resume.html">Resume</a></li>
+                <li><a href="https://github.com/lawnmowerman725/" target="_blank">GitHub</a></li>
+                <li><span>Projects</span></li>
+                <ul class="nested-menu">
+                    <li><a href="../overboard.html">Overboard!</a></li>
+                    <li><a href="../plague.html">Plague</a></li>
+                    <li><a href="../arduino/">Arduino Projects</a></li>
+                    <li><a href="../prism-planet.html">Prism Planet</a></li>
+                    <li><a href="../arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="../repentance.html">Repentance</a></li>
+                    <li><a href="../game-modding.html">Game Modding</a></li>
+                    <li><a href="../documentation.html">Technical Documentation</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
+    <div class="content">
+        <h1 class="page-heading">Four Seasons Snow Globe</h1>
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content hori-flex">
+                <div>
+                    <p>For the third project in IGME-470, we were tasked with creating a work of art. There have been
+                        numerous occasions during class presentations where we were exposed to art installations made with
+                        an Arduino, and I even gave a presentation about a sand-art coffee table I had discovered on the
+                        internet. However, now that it was time to come up with an idea of our own, I was drawing a
+                        blank. It was difficult for me to think of something I was happy with that also fit within the
+                        allotted two-week period. In the end, I considered objects that personally resonated with me. I
+                        always thought that snow globes had a way of transporting the viewer to a distant place or time,
+                        so I aimed to capture that feeling with the "Four Seasons Snow Globe".
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="skills-section">
+            <div class="column">
+                <h2>The Idea</h2>
+                <p class="small-text-p">The "Four Seasons Snow Globe" is a digital application made with the p5.js
+                    library. The app will display one of four different seasons, with the season being determined by
+                    the temperature of the Arduino. For instance, if the Arduino is in an area below 32 degrees
+                    Fahrenheit, then a winter scene will be displayed on the screen. Additionally, shaking the
+                    Arduino will cause something to happen within the scene. During winter, snow will fall from the
+                    sky. During a hot summer night, fireworks will fire off in the distance.</p>
+            </div>
+            <div class="spacer" id="skills-spacer"></div>
+            <div class="column dark-background gallery-wrapper-wrapper">
+                <div class="gallery-wrapper">
+                    <img src="img/project3Idea.png" alt="Project 3 Idea">
+                </div>
+            </div>
+        </section>
+        <section class="cut-in-bg">
+            <div class="cut-in-content hori-flex">
+            </div>
+        </section>
+        <section class="skills-section">
+            <div class="column">
+                <h2>Development</h2>
+                <p class="small-text-p">Now that this course is nearing its end, I'm beginning to see the fruits of
+                    my labor. The development of this project went smoothly and quickly thanks to the experience I've
+                    gained from my prior projects. Similarly to those projects, I began by drafting the circuit in
+                    TinkerCad (check out the <a href="./files/Project3.pdf"><strong>schematic</strong></a> and <a
+                        href="./files/Project3.csv"><strong>parts list</strong></a>). It features a temperature sensor
+                    and a tilt sensor like Homeworks 3 and 8, respectively. The LED will activate when it senses
+                    violent shaking (it's a good thing, don't worry). Due to my experience with serial communication
+                    from Project 2, it was very simple to implement this time around. Lastly, the p5.js application
+                    was the most time-consuming component of this project. It wasn't very difficult to create, but
+                    drawing the assets took up a decent portion of my development time.</p>
+            </div>
+            <div class="spacer" id="skills-spacer"></div>
+            <div class="column dark-background gallery-wrapper-wrapper">
+                <div class="gallery-wrapper">
+                    <img src="img/project3Circuit.png" alt="Project 3 Circuit">
+                </div>
+            </div>
+        </section>
+        <section class="cut-in-bg">
+            <div class="cut-in-content hori-flex">
+            </div>
+        </section>
+        <section class="skills-section">
+            <div class="column">
+                <h2>In Retrospect</h2>
+                <p class="small-text-p">I welcome you to view the two showcase videos - I'm very proud of how this
+                    project turned out. I think the Snow Globes are pleasant to look at, and the "shake" effects look
+                    convincing enough. I'm especially happy with the fireworks, since their implementation features a
+                    tiny amount of trigonometry. As you can see in the videos, I had some difficultly with
+                    manipulating the temperature to change the season - if this were an actual product, it would
+                    probably feature a potentiometer to select the desired season instead of basing it off the sensed
+                    temperature. My biggest regret with this project is not using it as an opportunity to experiment
+                    with new ideas and sensors - I'm still using the components provided in the starter kit. This
+                    project plays it very safe, and as a result, I can't say I learned too much from its completion.
+                    Instead, it provided me with a fantastic opportunity to strengthen my familiarity with the
+                    fundamentals, and I believe there's some worth in that. Anyways, I think the quality of my
+                    writing is beginning to falter, so I'll give my brain a rest and end it here.</p>
+            </div>
+            <div class="spacer" id="skills-spacer"></div>
+            <div class="column dark-background gallery-wrapper-wrapper">
+                <div class="gallery-wrapper">
+                    <figure class="is-16by9-width mt-6">
+                        <iframe src="https://drive.google.com/file/d/1hfoOLwRj9TtKqXExEFOYb6fRa-GCtQ3A/preview"
+                            width="360" height="202" allow="autoplay" title="Crystal Collector Gameplay Demo"></iframe>
+                    </figure>
+                    <figure class="is-16by9-width mt-6">
+                        <iframe src="https://drive.google.com/file/d/1KXcqZvZuEXR9BzCTzv-qhMFv7Yiic7kT/preview"
+                            width="360" height="202" allow="autoplay" title="Crystal Collector Controller Demo"></iframe>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="cut-in-bg">
+            <div class="cut-in-content">
+                <h2>References</h2>
+                <p>Fitzgerald, Scott, and Michael Shiloh. Arduino Projects Book: Everything You Need for Your First
+                    Arduino® Projects. Arduino, 2015.</p>
+            </div>
+        </section>
+    </div>
+    <script src="../script.js"></script>
+    <script src="../animation.js"></script>
+</body>
+
+</html>

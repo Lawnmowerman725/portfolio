@@ -31,6 +31,23 @@ body {
     overflow-x: hidden;
 }
 
+button {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 0;
+    padding: .75rem;
+    background-color: #dcdcea;
+    cursor: pointer;
+    transition: background-color 0.3s ease box-shadow 0.3s ease transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
 /* Close button inside the sidebar */
 .sidebar .close-btn {
     font-size: 30px;
@@ -226,9 +243,29 @@ body {
     margin-top: 4rem;
 }
 
+p.top-margin {
+    margin-top: 2rem !important;
+}
+
+p.margin-bottom {
+    margin-bottom: 2rem !important;
+}
+
+
+h2.no-margin {
+    margin: 0;
+}
+
+.column.short {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
 .bottom-margin {
     margin-bottom: 4rem;
 }
+
+
 
 .page-heading {
     background-color: #fff;
@@ -270,11 +307,20 @@ h2 {
     margin-bottom: 1.5rem;
 }
 
+h2 a {
+    text-decoration: none;
+    color: #333;
+}
+
+h2 a:hover {
+    color: #868996;
+}
+
 .cut-in-bg p {
     font-size: 1.2rem;
     line-height: 170%;
-    max-width: 625px;
     margin: 0 auto;
+    max-width: 900px;
 }
 
 /* Projects Section Styling */

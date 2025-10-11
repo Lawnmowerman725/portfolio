@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overboard! - Colby Heaton</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./media/favicon.ico">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="animated-bg"></canvas>
+
+    <header class="mobile-header">
+        <h1>Colby Heaton</h1>
+        <button class="menu-btn" id="menu-btn">&#9776;</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <h1>Colby Heaton</h1>
+        <nav>
+            <ul class="sidebar-menu">
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="https://github.com/lawnmowerman725/" target="_blank">GitHub</a></li>
+                <li><span>Projects</span></li>
+                <ul class="nested-menu">
+                    <li><a href="overboard.html">Overboard!</a></li>
+                    <li><a href="plague.html">Plague</a></li>
+                    <li><a href="./arduino/">Arduino Projects</a></li>
+                    <li><a href="prism-planet.html">Prism Planet</a></li>
+                    <li><a href="arcade-arena.html">Arcade Arena</a></li>
+                    <li><a href="repentance.html">Repentance</a></li>
+                    <li><a href="game-modding.html">Game Modding</a></li>
+                    <li><a href="documentation.html">Technical Documentation</a></li>
+                </ul>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <h1 class="page-heading">Overboard!</h1>
+
+        <div class="center-game-wrapper top-margin">
+            <div class="center-game">
+                <iframe src="https://www.youtube.com/embed/cpejEUmmdBQ?si=Q8R73JaMwLyNZYdj" title="Plague"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+        <h3 class="under-frame-disclaimer"><em>The above video was made by Heather Shields and me for the submission to MODE Fest 2025.</em></h3>
+
+        
+
+        <section class="cut-in-bg top-margin">
+            <div class="cut-in-content">
+                <h2>Quick Info</h2>
+                <ul class="standard-list">
+                    <li><em>Released:</em> May 2025</li>
+                    <li><em>Platform:</em> PC</li>
+                    <li><em>Genre:</em> Physical Challenge, Arcade, Game Show</li>
+                    <li><em>Software:</em> Unity, Figma, Resolume, GitHub, Google Drive</li>
+                    <li><em>Skills:</em> Teamwork, Programming, Game Design, Prototyping, User Testing, Exhibit Design</li>
+                    <li><em>Awards:</em> <a target="_blank" href="https://www.modesummit.com/#comp-mc672fhr">Best Interactive or Experiential, MODE Fest 2025</a></li>
+                    <li><em>Development Time:</em>3 Months</li>
+                    <li><a target="_blank" href="https://github.com/Overboard-RIT/overboard">Source Code &#x2934;</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="column">
+                <h2>Overview</h2>
+                <p class="small-text-p">
+                    <em>Overboard!</em> is a large-scale, physical game installation designed and built by a multidisciplinary team at RIT. Inspired by classic game shows and physical challenge experiences, <em>Overboard!</em> invites players to hop from digital platform to digital platform, collecting as much treasure as they can within the time limit. The game blends digital scoring, real-time feedback, and physical interaction to create a unique, immersive experience for players and spectators alike.
+                </p>
+                <p class="small-text-p">
+                    As a developer, I played a key role in programming the game logic, integrating Unity with the Microsoft Kinect, and implementing UI elements created by our designers. My responsibilities included prototyping gameplay mechanics (<a target="_blank" href="https://lawnmowerman725.itch.io/overboard">see this very early gameplay demo!</a>), developing the scoring and spawning systems, and collaborating with designers and engineers to ensure seamless interaction between software and physical components. I also contributed to user testing and exhibit design, helping refine the experience for public events and festivals.
+                </p>
+                <p class="small-text-p">
+                    Let's get into the technical details - <em>Overboard!</em> is a Unity project. We used four separate projectors to display the game; two were used for the leaderboard and UI elements, while the other two projectors displayed the main gameplay area on the floor. The game utilized a Microsoft Kinect sensor to track player movements and interactions with the projected platforms. The Kinect data was processed in Unity to determine player positions, jumps, and landings, allowing for real-time feedback and scoring.
+                </p>
+                <p class="small-text-p">
+                    After being showcased at Imagine RIT to hundreds of visitors, we submitted <em>Overboard!</em> to <a target="_blank" href="https://www.modesummit.com/#comp-mc672fhr">MODE Fest 2025</a>, where it won the <strong>Best Interactive or Experiential</strong> award. The project was featured in local news, highlighting our team's innovative approach to blending technology and physical play.
+                </p>
+            </div>
+
+            <div class="spacer" id="skills-spacer"></div>
+
+            <div class="column dark-background gallery-wrapper-wrapper">
+                <div class="gallery-wrapper">
+                    <img src="https://framerusercontent.com/images/2gp8A7EtU0hrs4PfHwvt1O7lHbA.png?scale-down-to=1024" alt="">
+                    <img src="https://framerusercontent.com/images/5F6V9q2AXhrXuJUBB8ooYfXokek.png?scale-down-to=1024" alt="">
+                    <img src="https://framerusercontent.com/images/OjayZsOL2MBExjGW8XcfClZjgI.jpeg?scale-down-to=1024" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="cut-in-bg bottom-margin">
+            <div class="cut-in-content hori-flex">
+                <div class="column">
+                    <h2>MODE Fest 2025 & News Feature</h2>
+                    <p class="small-text-p">
+                        <em>Overboard!</em> was honored with the <strong>Best Interactive or Experiential</strong> award at <a target="_blank" href="https://www.modesummit.com/#comp-mc672fhr">MODE Fest 2025</a>, recognizing our team's creativity and technical achievement. Following the event, I was interviewed by local news about the project and our development process.
+                    </p>
+                    <div class="center-game-wrapper top-margin">
+                        <div class="center-game">
+                            <iframe src="https://www.youtube.com/embed/AVDUttnd4MA?si=JVp3h9d9zR6JCOl7" title="Overboard News Interview"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <h3 class="under-frame-disclaimer"><em>See the full news story <a href="https://www.rochesterfirst.com/news/local-news/rit-students-win-award-for-design-of-game-overboard/" target="_blank">here</a>.</em></h3>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animation.js"></script>
+</body>
+
+</html>
