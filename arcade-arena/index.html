@@ -1,53 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arcade Arena - Colby Heaton</title>
+    <title>Arcade Arena | Colby Heaton</title>
     <meta name="description" content="Arcade Arena: Mobile tycoon game by Colby Heaton. IGME-340 final project portfolio.">
     <meta name="keywords" content="Arcade Arena, Colby Heaton, mobile game, tycoon, IGME-340, Flutter, Dart, portfolio">
     <meta name="author" content="Colby Heaton">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/x-icon" href="./media/favicon.ico">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
+    <meta name="description" content="Arcade Arena: Mobile tycoon game by Colby Heaton. IGME-340 final project portfolio.">
+    <meta name="keywords" content="Arcade Arena, Colby Heaton, mobile game, tycoon, IGME-340, Flutter, Dart, portfolio">
+    <meta name="author" content="Colby Heaton">
+    <meta property="og:title" content="Arcade Arena | Colby Heaton">
+    <meta property="og:description" content="Arcade Arena: Mobile tycoon game by Colby Heaton. IGME-340 final project portfolio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://colbyheaton.com/arcade-arena/">
+    <meta property="og:image" content="https://colbyheaton.com/media/arcade-arena-thumb.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arcade Arena | Colby Heaton">
+    <meta name="twitter:description" content="Arcade Arena: Mobile tycoon game by Colby Heaton. IGME-340 final project portfolio.">
+    <meta name="twitter:image" content="https://colbyheaton.com/media/arcade-arena-thumb.png">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 </head>
-
 <body>
     <canvas id="animated-bg"></canvas>
-
     <header class="mobile-header">
         <h1>Colby Heaton</h1>
         <button class="menu-btn" id="menu-btn">&#9776;</button>
     </header>
-
-    <!-- Sidebar -->
     <aside class="sidebar" id="sidebar">
         <button class="close-btn" id="close-btn">&times;</button>
         <h1>Colby Heaton</h1>
         <nav>
             <ul class="sidebar-menu">
-                <li><a href="index.html">About Me</a></li>
-                <li><a href="resume.html">Resume</a></li>
+                <li><a href="/">About Me</a></li>
+                <li><a href="/resume/">Resume</a></li>
                 <li><a href="https://github.com/lawnmowerman725/" target="_blank">GitHub</a></li>
                 <li><span>Projects</span></li>
                 <ul class="nested-menu">
-                    <li><a href="overboard.html">Overboard!</a></li>
-                    <li><a href="plague.html">Plague</a></li>
-                    <li><a href="./arduino/">Arduino Projects</a></li>
-                    <li><a href="prism-planet.html">Prism Planet</a></li>
-                    <li><a href="arcade-arena.html">Arcade Arena</a></li>
-                    <li><a href="repentance.html">Repentance</a></li>
-                    <li><a href="game-modding.html">Game Modding</a></li>
-                    
+                    <li><a href="/overboard/" >Overboard!</a></li>
+                    <li><a href="/plague/">Plague</a></li>
+                    <li><a href="/arduino/">Arduino Projects</a></li>
+                    <li><a href="/prism-planet/">Prism Planet</a></li>
+                    <li><a href="/arcade-arena/" class="current-page">Arcade Arena</a></li>
+                    <li><a href="/repentance/">Repentance</a></li>
+                    <li><a href="/game-modding/">Game Modding</a></li>
+                    <li><a href="/secret/" class="secret-link">???</a></li>
                 </ul>
             </ul>
         </nav>
     </aside>
-
     <div class="content">
         <h1 class="page-heading">Arcade Arena</h1>
 
@@ -101,8 +107,8 @@
 
             <div class="column dark-background gallery-wrapper-wrapper">
                 <div class="gallery-wrapper">
-                    <img src="media/arcade-arena-1.png" alt="">
-                    <img src="media/arcade-arena-3.png" alt="">
+                    <img src="/media/arcade-arena-1.png" alt="">
+                    <img src="/media/arcade-arena-3.png" alt="">
                 </div>
             </div>
         </section>
@@ -113,8 +119,7 @@
         </section>
     </div>
 
-    <script src="script.js"></script>
-    <script src="animation.js"></script>
+    <script src="/script.js"></script>
+    <script src="/animation.js"></script>
 </body>
-
 </html>

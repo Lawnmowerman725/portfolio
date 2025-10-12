@@ -142,6 +142,18 @@ button:hover {
     margin-bottom: 15px;
 }
 
+.nested-menu-sequel {
+    margin-left: 20px;
+}
+
+a.secret-link {
+    color: rgb(51, 51, 51) !important;
+}
+
+a.secret-link:hover {
+    color: #868996 !important;
+}
+
 .sidebar nav ul li a {
     color: rgb(188, 188, 188);
     text-decoration: none;
@@ -149,6 +161,10 @@ button:hover {
     transition: color 0.3s ease;
     margin-left: 15px;
     width: auto;
+}
+
+.sidebar nav ul li a.current-page {
+    color: rgb(234, 234, 234);
 }
 
 .sidebar nav ul li a:hover {
